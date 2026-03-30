@@ -1,0 +1,21 @@
+
+[SYSTEM] Training GeoFusionNet on: cuda
+[INIT] No checkpoint found. Starting fresh from Epoch 0.
+[DATA] Loading dataset from: ./data/DTU
+[DATASET] train initialized with 80 scans.
+
+[START] Training for 16 remaining epochs...
+Traceback (most recent call last):
+  File "train_geofusionnet.py", line 145, in <module>
+    train(args)
+  File "train_geofusionnet.py", line 88, in train
+    outputs = model(batch)
+  File "/home/gobika/miniconda3/envs/geofusion/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/gobika/miniconda3/envs/geofusion/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/gobika/Research_Gobika/GeoFusion/models/network.py", line 26, in forward
+    volume = build_cost_volume(ref_feat, src_feats, intrinsics, extrinsics, depth_vals)
+  File "/home/gobika/Research_Gobika/GeoFusion/models/regularization.py", line 35, in build_cost_volume
+    pts_3d = points_ref_unit.unsqueeze(1) * depth_values.view(B, D, 1, 1) # [B, D, 3, HW]
+RuntimeError: The size of tensor a (3) must match the size of tensor b (192) at non-singleton dimension 2

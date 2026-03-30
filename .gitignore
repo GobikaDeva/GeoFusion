@@ -1,0 +1,16 @@
+
+# Models
+*.pth
+*.pt
+checkpoints/
+
+# Data
+data/
+*.ply
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/
