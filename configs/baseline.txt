@@ -1,0 +1,5 @@
+img_scale=1.0
+n_views=5
+num_depth=192
+conf=0.2
+voxel=0.0

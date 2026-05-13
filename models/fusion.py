@@ -18,13 +18,22 @@ class BiAttnModule(nn.Module):
         B, C, H, W = rgb.shape
         
         # Flatten spatial
-        q = self.q_rgb(rgb).view(B, C, -1).permute(0, 2, 1) #
-        k = self.k_geo(geo).view(B, C, -1)                  #
-        v = self.v_geo(geo).view(B, C, -1).permute(0, 2, 1) #
+        q = self.q_rgb(rgb).view(B, C, -1).permute(0, 2, 1) # [B, HW, C]
+        k = self.k_geo(geo).view(B, C, -1)                  # [B, C, HW]
+        v = self.v_geo(geo).view(B, C, -1).permute(0, 2, 1) # [B, HW, C]
         
-        # Attention: RGB queries Geometry
-        attn = torch.bmm(q, k) * self.scale
-        attn = attn.softmax(dim=-1)
+        # --- UPDATED SYNTAX ---
+        # Fixed the deprecation warning
+        with torch.amp.autocast('cuda', enabled=False):
+            q_fp32 = q.to(torch.float32)
+            k_fp32 = k.to(torch.float32)
+            
+            attn = torch.bmm(q_fp32, k_fp32) * self.scale
+            attn = attn.softmax(dim=-1)
+            
+        # Cast back to original precision for the rest of the network
+        attn = attn.to(v.dtype)
+        # ----------------------
         
         out = torch.bmm(attn, v).permute(0, 2, 1).view(B, C, H, W)
         
@@ -36,15 +45,9 @@ def apply_geometric_consistency(depth_ref, depth_src, t_r, t_source, prob_map, p
     Filters point cloud based on confidence and multi-view reprojection constraints.
     Applied during the depth map to point cloud fusion phase.
     """
-    # 1. Confidence Thresholding based on Gaussian-Mixture Model bounds
     valid_conf = prob_map >= prob_threshold
-    
-    # 2. Spatial Reprojection Constraint (< 1 pixel)
     spatial_dist = torch.norm(t_r - t_source, dim=-1) < 1.0
-    
-    # 3. Relative Depth Error Constraint (< 1%)
     rel_depth_err = torch.abs(depth_ref - depth_src) / torch.max(depth_ref, depth_src) < 0.01
     
-    # Boolean mask for fusion: Only pixels meeting all criteria are fused into the 3D space
     valid_geometry_mask = valid_conf & spatial_dist & rel_depth_err
     return valid_geometry_mask

@@ -19,3 +19,31 @@ Traceback (most recent call last):
   File "/home/gobika/Research_Gobika/GeoFusion/models/regularization.py", line 35, in build_cost_volume
     pts_3d = points_ref_unit.unsqueeze(1) * depth_values.view(B, D, 1, 1) # [B, D, 3, HW]
 RuntimeError: The size of tensor a (3) must match the size of tensor b (192) at non-singleton dimension 2
+python: can't open file 'eval_geofusion_corrected.py': [Errno 2] No such file or directory
+usage: test_geofusionnet_fusion.py [-h] --data_path DATA_PATH --list_file
+                                   LIST_FILE --checkpoint CHECKPOINT
+                                   [--img_scale IMG_SCALE] [--n_views N_VIEWS]
+                                   [--voxel VOXEL]
+test_geofusionnet_fusion.py: error: unrecognized arguments: python test_geofusionnet_fusion.py lists/val.txt
+Traceback (most recent call last):
+  File "test_geofusionnet_fusion.py", line 489, in <module>
+    test(args)
+  File "test_geofusionnet_fusion.py", line 274, in test
+    ckpt = torch.load(args.checkpoint,
+  File "/home/gobika/miniconda3/envs/geofusion/lib/python3.8/site-packages/torch/serialization.py", line 1065, in load
+    with _open_file_like(f, 'rb') as opened_file:
+  File "/home/gobika/miniconda3/envs/geofusion/lib/python3.8/site-packages/torch/serialization.py", line 468, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "/home/gobika/miniconda3/envs/geofusion/lib/python3.8/site-packages/torch/serialization.py", line 449, in __init__
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: 'checkpoints/geofusionnet_latest.ckpt'
+
+Processing scan9_train
+Predict:   0%|          | 0/49 [00:00<?, ?it/s]Predict:   2%|▏         | 1/49 [00:00<00:23,  2.00it/s]Predict:   6%|▌         | 3/49 [00:00<00:07,  5.90it/s]Predict:  10%|█         | 5/49 [00:00<00:04,  9.17it/s]Predict:  14%|█▍        | 7/49 [00:00<00:03, 11.82it/s]Predict:  18%|█▊        | 9/49 [00:00<00:02, 13.68it/s]Predict:  22%|██▏       | 11/49 [00:01<00:02, 14.73it/s]Predict:  27%|██▋       | 13/49 [00:01<00:02, 15.76it/s]Predict:  31%|███       | 15/49 [00:01<00:02, 16.46it/s]Predict:  35%|███▍      | 17/49 [00:01<00:01, 17.07it/s]Predict:  39%|███▉      | 19/49 [00:01<00:01, 17.40it/s]Predict:  43%|████▎     | 21/49 [00:01<00:01, 17.84it/s]Predict:  47%|████▋     | 23/49 [00:01<00:01, 18.16it/s]Predict:  51%|█████     | 25/49 [00:01<00:01, 18.27it/s]Predict:  55%|█████▌    | 27/49 [00:01<00:01, 18.31it/s]Predict:  59%|█████▉    | 29/49 [00:02<00:01, 18.37it/s]Predict:  63%|██████▎   | 31/49 [00:02<00:00, 18.33it/s]Predict:  67%|██████▋   | 33/49 [00:02<00:00, 18.33it/s]Predict:  71%|███████▏  | 35/49 [00:02<00:00, 18.41it/s]Predict:  76%|███████▌  | 37/49 [00:02<00:00, 18.44it/s]Predict:  80%|███████▉  | 39/49 [00:02<00:00, 18.61it/s]Predict:  84%|████████▎ | 41/49 [00:02<00:00, 18.72it/s]Predict:  88%|████████▊ | 43/49 [00:02<00:00, 18.71it/s]Predict:  92%|█████████▏| 45/49 [00:02<00:00, 18.68it/s]Predict:  96%|█████████▌| 47/49 [00:02<00:00, 18.61it/s]Predict: 100%|██████████| 49/49 [00:03<00:00, 18.61it/s]Predict: 100%|██████████| 49/49 [00:03<00:00, 15.87it/s]
+Fuse:   0%|          | 0/49 [00:00<?, ?it/s]Fuse: 100%|██████████| 49/49 [00:00<00:00, 1036.49it/s]
+Saved: fused_scan9.ply Points: 3667
+
+Processing scan9_train
+Predict:   0%|          | 0/49 [00:00<?, ?it/s]Predict:   2%|▏         | 1/49 [00:00<00:17,  2.70it/s]Predict:   6%|▌         | 3/49 [00:00<00:06,  7.34it/s]Predict:  10%|█         | 5/49 [00:00<00:04, 10.76it/s]Predict:  14%|█▍        | 7/49 [00:00<00:03, 13.12it/s]Predict:  18%|█▊        | 9/49 [00:00<00:02, 14.78it/s]Predict:  22%|██▏       | 11/49 [00:00<00:02, 15.71it/s]Predict:  27%|██▋       | 13/49 [00:01<00:02, 16.54it/s]Predict:  31%|███       | 15/49 [00:01<00:01, 17.10it/s]Predict:  35%|███▍      | 17/49 [00:01<00:01, 17.58it/s]Predict:  39%|███▉      | 19/49 [00:01<00:01, 18.08it/s]Predict:  43%|████▎     | 21/49 [00:01<00:01, 18.41it/s]Predict:  47%|████▋     | 23/49 [00:01<00:01, 18.29it/s]Predict:  51%|█████     | 25/49 [00:01<00:01, 18.30it/s]Predict:  55%|█████▌    | 27/49 [00:01<00:01, 18.27it/s]Predict:  59%|█████▉    | 29/49 [00:01<00:01, 18.32it/s]Predict:  63%|██████▎   | 31/49 [00:01<00:00, 18.26it/s]Predict:  67%|██████▋   | 33/49 [00:02<00:00, 18.23it/s]Predict:  71%|███████▏  | 35/49 [00:02<00:00, 18.27it/s]Predict:  76%|███████▌  | 37/49 [00:02<00:00, 18.37it/s]Predict:  80%|███████▉  | 39/49 [00:02<00:00, 18.48it/s]Predict:  84%|████████▎ | 41/49 [00:02<00:00, 18.56it/s]Predict:  88%|████████▊ | 43/49 [00:02<00:00, 18.51it/s]Predict:  92%|█████████▏| 45/49 [00:02<00:00, 18.48it/s]Predict:  96%|█████████▌| 47/49 [00:02<00:00, 18.38it/s]Predict: 100%|██████████| 49/49 [00:02<00:00, 18.35it/s]Predict: 100%|██████████| 49/49 [00:02<00:00, 16.52it/s]
+Fuse:   0%|          | 0/49 [00:00<?, ?it/s]Fuse: 100%|██████████| 49/49 [00:00<00:00, 1222.63it/s]
+Saved: fused_scan9.ply Points: 38140

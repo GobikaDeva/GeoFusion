@@ -1,155 +1,167 @@
-import os
-import torch
-import numpy as np
-import cv2
-import argparse
-import torch.nn.functional as F
+# -*- coding: utf-8 -*-
+import os, glob, torch, cv2, numpy as np
+from tqdm import tqdm
 from models.network import GeoFusionNet
 
-def load_cam(file, interval_scale=1.06):
-    with open(file) as f:
-        words = f.read().split()
-    extrinsic = np.array(words[1:17], dtype=np.float32).reshape(4, 4)
-    intrinsic = np.array(words[18:27], dtype=np.float32).reshape(3, 3)
-    return intrinsic, extrinsic, float(words[27]), float(words[28]) * interval_scale
+# -------------------------
+# Utils
+# -------------------------
 
-def save_ply(points, colors, filename):
-    if len(points) == 0: 
-        print("[ERROR] No points survived filtering. Try lowering --conf_thresh.")
-        return
-    points, colors = np.array(points), np.array(colors)
-    with open(filename, 'w') as f:
-        f.write(f"ply\nformat ascii 1.0\nelement vertex {len(points)}\n")
-        f.write("property float x\nproperty float y\nproperty float z\n")
-        f.write("property uchar red\nproperty uchar green\nproperty uchar blue\nend_header\n")
-        for p, c in zip(points, colors):
-            f.write(f"{p[0]:.4f} {p[1]:.4f} {p[2]:.4f} {int(c[0])} {int(c[1])} {int(c[2])}\n")
-    print(f"\n[SUCCESS] Saved {len(points)} points to {filename}")
+def read_scan_list(list_file):
+    with open(list_file) as f:
+        return [line.strip() for line in f.readlines() if line.strip()]
 
-def check_consistency(ref_v, src_v, ref_depth, src_depth, dist_thresh=1.0, ncc_thresh=0.8):
-    h, w = ref_depth.shape
-    y, x = np.where(ref_depth > 0)
-    z = ref_depth[y, x]
+def find_images(scan_path):
+    patterns = ["rect_*_3_r5000.png", "rect_*_3_*.png", "*.png"]
+    for pattern in patterns:
+        files = sorted(glob.glob(os.path.join(scan_path, pattern)))
+        if len(files) > 0: return files
+    return []
 
-    # Re-project Ref to Src
-    pts_cam = np.linalg.inv(ref_v['intr']) @ (np.vstack((x, y, np.ones_like(x))) * z)
-    pts_world = np.linalg.inv(ref_v['extr']) @ np.vstack((pts_cam, np.ones((1, pts_cam.shape[1]))))
-    pts_src_cam = src_v['extr'] @ pts_world
-    pts_src_pix = src_v['intr'] @ pts_src_cam[:3]
-    
-    sx = pts_src_pix[0] / (pts_src_pix[2] + 1e-7)
-    sy = pts_src_pix[1] / (pts_src_pix[2] + 1e-7)
+def load_image(path, scale):
+    img = cv2.imread(path)
+    if img is None: return None
+    img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
+    if scale != 1.0:
+        img = cv2.resize(img, None, fx=scale, fy=scale, interpolation=cv2.INTER_LINEAR)
+    return torch.from_numpy(img.astype(np.float32) / 255.0).permute(2, 0, 1)
 
-    # Valid projection mask (with patch border for NCC)
-    mask = (sx >= 2) & (sx < w-2) & (sy >= 2) & (sy < h-2)
-    curr_x, curr_y = sx[mask].astype(np.int32), sy[mask].astype(np.int32)
-    
-    # 1. Geometric Check
-    dist_diff = np.abs(pts_src_cam[2, mask] - src_depth[curr_y, curr_x])
-    geo_valid = dist_diff < dist_thresh
+def load_camera(cam_file):
+    if not os.path.exists(cam_file): return None, None
+    try:
+        with open(cam_file, "r") as f:
+            lines = f.readlines()
+        def get_vals(line):
+            return [float(v) for v in line.strip().split() if v.replace('.','',1).replace('-','',1).isdigit()]
+        ext = []
+        for i in range(1, 5):
+            ext.append(get_vals(lines[i])[:4])
+        ext = np.array(ext, dtype=np.float32)
+        intrin = []
+        for i in range(7, 10):
+            intrin.append(get_vals(lines[i])[:3])
+        intrin = np.array(intrin, dtype=np.float32)
+        return intrin, ext
+    except Exception:
+        return None, None
 
-    # 2. Photometric Check (NCC)
-    ref_g = cv2.cvtColor(ref_v['img'], cv2.COLOR_RGB2GRAY).astype(np.float32)
-    src_g = cv2.cvtColor(src_v['img'], cv2.COLOR_RGB2GRAY).astype(np.float32)
-    
-    final_indices = []
-    valid_indices_in_yx = np.where(mask)[0]
-    
-    for i, idx in enumerate(valid_indices_in_yx):
-        if geo_valid[i]:
-            # 5x5 Patch correlation
-            r_p = ref_g[y[idx]-2:y[idx]+3, x[idx]-2:x[idx]+3]
-            s_p = src_g[curr_y[i]-2:curr_y[i]+3, curr_x[i]-2:curr_x[i]+3]
-            r_p = (r_p - np.mean(r_p)) / (np.std(r_p) + 1e-5)
-            s_p = (s_p - np.mean(s_p)) / (np.std(s_p) + 1e-5)
-            if np.mean(r_p * s_p) > ncc_thresh:
-                final_indices.append(idx)
-    return final_indices
+def load_pairs(pair_file):
+    pairs = {}
+    with open(pair_file) as f:
+        lines = f.readlines()
+        num_view = int(lines[0].strip())
+        for i in range(num_view):
+            ref_view = int(lines[2*i+1].strip())
+            src_info = lines[2*i+2].strip().split()
+            pairs[ref_view] = [int(src_info[j]) for j in range(1, 2*int(src_info[0]), 2)]
+    return pairs
+
+def depth_to_world(depth, K, E):
+    depth = np.nan_to_num(depth)
+    if np.mean(depth) < 10.0:
+        depth *= 1000.0
+    h, w = depth.shape
+    ys, xs = np.meshgrid(np.arange(h), np.arange(w), indexing='ij')
+    xs, ys, zs = xs.reshape(-1), ys.reshape(-1), depth.reshape(-1)
+    mask = zs > 1.0
+    if not np.any(mask): return np.zeros((0, 3)), mask
+    xs, ys, zs = xs[mask], ys[mask], zs[mask]
+    pts = np.stack([xs, ys, np.ones_like(xs)], axis=0)
+    pts = np.linalg.inv(K) @ pts * zs
+    R, t = E[:3, :3], E[:3, 3].reshape(3, 1)
+    pts_world = R.T @ (pts - t)
+    return pts_world.T, mask
+
+# -------------------------
+# Main
+# -------------------------
 
 def test(args):
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    print(f"[INFO] Using device: {device}")
+    
     model = GeoFusionNet().to(device)
     ckpt = torch.load(args.checkpoint, map_location=device, weights_only=False)
-    model.load_state_dict(ckpt['model_state_dict'] if 'model_state_dict' in ckpt else ckpt, strict=False)
+    state_dict = ckpt.get("model_state_dict", ckpt)
+    model.load_state_dict(state_dict, strict=False)
     model.eval()
 
-    with open(os.path.join(args.data_path, 'Cameras', 'pair.txt')) as f:
-        num_viewpoint = int(f.readline())
-        pair_data = [(int(f.readline().strip()), [int(x) for x in f.readline().split()[1::2]]) for _ in range(num_viewpoint)]
+    scan_list = read_scan_list(args.list_file)
+    pair_file = os.path.join(args.data_path, "Cameras", "pair.txt")
+    pairs = load_pairs(pair_file)
 
-    all_depths, all_info = {}, {}
+    for scan in scan_list:
+        folder = scan if scan.endswith("_train") else f"{scan}_train"
+        scan_path = os.path.join(args.data_path, "Rectified", folder)
+        if not os.path.exists(scan_path):
+            scan_path = os.path.join(args.data_path, "Rectified", scan.replace("_train",""))
 
-    print("--- Phase 1: Inference ---")
-    with torch.no_grad():
-        for ref_view, src_views in pair_data:
-            v_ids = [ref_view] + src_views[:args.n_views - 1]
-            imgs, intrs, extrs = [], [], []
-            
-            for vid in v_ids:
-                cam_path = os.path.join(args.data_path, 'Cameras', f'{vid:08d}_cam.txt')
-                # Flexible path checking for different DTU versions
-                img_path = None
-                for suffix in ['_3_r5000.png', '_max.png', '.png']:
-                    p = os.path.join(args.data_path, 'Rectified', args.scan, f'rect_{vid+1:03d}{suffix}')
-                    if os.path.exists(p):
-                        img_path = p
-                        break
+        print(f"\n[INFO] Processing {scan}")
+        img_files = find_images(scan_path)
+        if not img_files: continue
+
+        cam_path = os.path.join(args.data_path, "Cameras", "train")
+        all_pts, all_cols = [], [] # <--- VARIABLE INITIALIZED AS all_cols
+
+        with torch.no_grad():
+            for ref_view in tqdm(pairs, desc=f"Scanning"):
+                if ref_view >= len(img_files): continue
                 
-                if img_path is None: continue
-
-                intr, extr, d_min, d_int = load_cam(cam_path)
-                raw_img = cv2.imread(img_path)
-                img = cv2.resize(cv2.cvtColor(raw_img, cv2.COLOR_BGR2RGB), None, fx=args.img_scale, fy=args.img_scale)
-                intr[0:2, :] *= args.img_scale
+                view_ids = [ref_view] + pairs[ref_view][:args.n_views - 1]
+                imgs, Ks, Es = [], [], []
                 
-                imgs.append(torch.from_numpy(img.astype(np.float32)/255.0).permute(2,0,1))
-                intrs.append(torch.from_numpy(intr)); extrs.append(torch.from_numpy(extr))
-                if vid == ref_view: all_info[vid] = {'intr': intr, 'extr': extr, 'img': img, 'd_min': d_min, 'd_int': d_int}
+                for idx in view_ids:
+                    img = load_image(img_files[idx], args.img_scale)
+                    cam_file = os.path.join(cam_path, f"{idx:08d}_cam.txt")
+                    K, E = load_camera(cam_file)
+                    if img is None or K is None: continue
+                    imgs.append(img); Ks.append(torch.from_numpy(K).float()); Es.append(torch.from_numpy(E).float())
 
-            if len(imgs) < args.n_views: continue
+                if len(imgs) < args.n_views: continue
 
-            batch = {
-                "imgs": torch.stack(imgs).unsqueeze(0).to(device),
-                "intrinsics": torch.stack(intrs).unsqueeze(0).to(device),
-                "extrinsics": torch.stack(extrs).unsqueeze(0).to(device),
-                "geo_priors": torch.zeros((1, args.n_views, 1, img.shape[0], img.shape[1])).to(device),
-                "depth_values": (torch.arange(0, 192, device=device).float() * d_int + d_min).unsqueeze(0)
-            }
-            out = model(batch)
-            all_depths[ref_view] = F.interpolate(out["depth"][:, 0:1], size=img.shape[:2], mode='nearest').squeeze().cpu().numpy()
-            all_info[ref_view]['conf'] = F.interpolate(out["confidence"][:, 0:1], size=img.shape[:2], mode='bilinear').squeeze().cpu().numpy()
-            print(f"Processed View {ref_view}", end="\r")
+                imgs_tensor = torch.stack(imgs).unsqueeze(0).to(device)
+                geo_priors = torch.mean(imgs_tensor, dim=2, keepdim=True) # 1-channel fix
 
-    print("\n--- Phase 2: Multi-View Fusion ---")
-    p_final, c_final = [], []
-    for ref_view, src_views in pair_data:
-        if ref_view not in all_depths: continue
-        ref_d, ref_v = all_depths[ref_view], all_info[ref_view]
-        consistent_map = np.zeros(ref_d.shape)
+                batch = {
+                    "imgs": imgs_tensor,
+                    "geo_priors": geo_priors,
+                    "intrinsics": torch.stack(Ks).unsqueeze(0).to(device),
+                    "extrinsics": torch.stack(Es).unsqueeze(0).to(device),
+                    "depth_values": torch.linspace(425, 935, 192).unsqueeze(0).to(device)
+                }
+
+                with torch.amp.autocast("cuda"):
+                    out = model(batch)
+
+                depth = out["depth"].squeeze().cpu().numpy()
+                pts, mask = depth_to_world(depth, Ks[0].numpy(), Es[0].numpy())
+                
+                if pts.shape[0] > 0:
+                    h_d, w_d = depth.shape
+                    ref_img = cv2.resize(imgs[0].permute(1, 2, 0).numpy(), (w_d, h_d))
+                    all_pts.append(pts)
+                    all_cols.append(ref_img.reshape(-1, 3)[mask]) # <--- FIXED VARIABLE NAME
+
+        if not all_pts:
+            print(f"[CRITICAL] Empty point cloud for {scan}.")
+            continue
+
+        f_pts = np.concatenate(all_pts, 0)
+        f_cols = np.concatenate(all_cols, 0)
         
-        for svid in src_views[:3]: # Check top 3 neighbors
-            if svid not in all_depths: continue
-            valid_idx = check_consistency(ref_v, all_info[svid], ref_d, all_depths[svid])
-            if valid_idx:
-                y_v, x_v = np.unravel_index(valid_idx, ref_d.shape)
-                consistent_map[y_v, x_v] += 1
-
-        mask = (ref_v['conf'] > args.conf_thresh) & (consistent_map >= 2)
-        y, x = np.where(mask); z = ref_d[mask]
-        
-        if len(z) > 0:
-            pts_cam = np.linalg.inv(ref_v['intr']) @ (np.vstack((x, y, np.ones_like(x))) * z)
-            pts_world = (np.linalg.inv(ref_v['extr']) @ np.vstack((pts_cam, np.ones((1, len(z))))))[:3].T
-            p_final.extend(pts_world.tolist()); c_final.extend(ref_v['img'][y, x].tolist())
-
-    save_ply(p_final, c_final, f"fused_{args.scan}.ply")
+        ply_name = f"fused_{scan.replace('_train', '')}.ply"
+        with open(ply_name, "w") as f:
+            f.write(f"ply\nformat ascii 1.0\nelement vertex {len(f_pts)}\nproperty float x\nproperty float y\nproperty float z\nproperty uchar red\nproperty uchar green\nproperty uchar blue\nend_header\n")
+            for p, c in zip(f_pts, f_cols):
+                f.write(f"{p[0]:.4f} {p[1]:.4f} {p[2]:.4f} {int(c[0]*255)} {int(c[1]*255)} {int(c[2]*255)}\n")
+        print(f"[SUCCESS] Saved {ply_name}. Points: {len(f_pts)}")
 
 if __name__ == "__main__":
+    import argparse
     parser = argparse.ArgumentParser()
-    parser.add_argument('--data_path', type=str, required=True)
-    parser.add_argument('--scan', type=str, default='scan1')
-    parser.add_argument('--checkpoint', type=str, required=True)
-    parser.add_argument('--conf_thresh', type=float, default=0.5)
-    parser.add_argument('--img_scale', type=float, default=1.0)
-    parser.add_argument('--n_views', type=int, default=5)
+    parser.add_argument("--data_path", required=True)
+    parser.add_argument("--list_file", required=True)
+    parser.add_argument("--checkpoint", required=True)
+    parser.add_argument("--img_scale", type=float, default=0.5)
+    parser.add_argument("--n_views", type=int, default=3)
     test(parser.parse_args())

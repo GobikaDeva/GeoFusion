@@ -2,180 +2,173 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-
+# ===============================
+# COST VOLUME BUILDER
+# ===============================
 def build_cost_volume(ref_feat, src_feats, intrinsics, extrinsics, depth_values):
-    """
-    Final stable cost volume builder (multi-view safe)
-
-    Supports:
-    - intrinsics: [B, N, 3, 3]
-    - extrinsics: [B, N, 4, 4]
-    """
-
-    print(">>> ENTER build_cost_volume")
-
-    # ---- DEBUG INPUTS ----
-    print("ref_feat:", ref_feat.shape)
-    print("src_feats[0]:", src_feats[0].shape if len(src_feats) > 0 else "None")
-    print("depth_values:", depth_values.shape)
-    print("intrinsics:", intrinsics.shape)
-    print("extrinsics:", extrinsics.shape)
-
-    # ---- VALIDATION ----
-    assert ref_feat.dim() == 4, "ref_feat must be [B,C,H,W]"
-    assert depth_values.dim() == 2, "depth_values must be [B,D]"
-    assert extrinsics.shape[-2:] == (4, 4), "extrinsics must be [B,N,4,4]"
 
     B, C, H, W = ref_feat.shape
     D = depth_values.shape[1]
     device = ref_feat.device
 
-    print(f"Resolved dims ? B:{B}, C:{C}, H:{H}, W:{W}, D:{D}")
+    # ===============================
+    # FIX 1: Feature normalization
+    # ===============================
+    ref_feat = F.normalize(ref_feat, dim=1)
+    src_feats = [F.normalize(f, dim=1) for f in src_feats]
 
-    # ---- FIX: HANDLE MULTI-VIEW INTRINSICS ----
-    if intrinsics.dim() == 4:
-        # [B, N, 3, 3] ? take reference view
-        curr_K = intrinsics[:, 0].clone()
-    else:
-        # already [B,3,3]
-        curr_K = intrinsics.clone()
+    # ---- Intrinsics ----
+    K = intrinsics[:, 0].to(torch.float32)
+    inv_K = torch.inverse(K)
 
-    curr_K = curr_K.float()
-    extrinsics = extrinsics.float()
-    depth_values = depth_values.float()
-    ref_feat = ref_feat.float()
-
-    # ---- SCALE INTRINSICS ----
-    orig_H = 128.0
-    orig_W = 160.0
-
-    scale_x = W / orig_W
-    scale_y = H / orig_H
-
-    curr_K[:, 0, 0] *= scale_x
-    curr_K[:, 0, 2] *= scale_x
-    curr_K[:, 1, 1] *= scale_y
-    curr_K[:, 1, 2] *= scale_y
-
-    inv_K = torch.inverse(curr_K)
-
-    # ---- PIXEL GRID ----
+    # ---- Pixel grid ----
     y, x = torch.meshgrid(
         torch.arange(H, device=device, dtype=torch.float32),
         torch.arange(W, device=device, dtype=torch.float32),
         indexing='ij'
     )
 
-    grid = torch.stack([x, y, torch.ones_like(x)], dim=0)  # [3,H,W]
-    grid = grid.reshape(3, -1)  # [3,HW]
-    grid = grid.unsqueeze(0).repeat(B, 1, 1)  # [B,3,HW]
+    grid = torch.stack([x, y, torch.ones_like(x)], dim=0)
+    grid = grid.view(3, -1).unsqueeze(0).repeat(B, 1, 1)
 
-    # ---- BACKPROJECT ----
-    points_ref_unit = torch.matmul(inv_K, grid).contiguous()
+    # ---- Back-project ----
+    points_ref = torch.matmul(inv_K, grid)
+    HW = points_ref.shape[-1]
 
-    print("grid shape:", grid.shape)
-    print("points_ref_unit shape:", points_ref_unit.shape)
-
-    HW = points_ref_unit.shape[-1]
-    print("Computed HW:", HW)
-
-    # ---- INIT COST VOLUME ----
     ref_volume = ref_feat.unsqueeze(2).repeat(1, 1, D, 1, 1)
 
-    volume_sum = ref_volume.clone()
-    volume_sq_sum = ref_volume ** 2
+    volume_sum = ref_volume.to(torch.float32)
+    volume_sq_sum = volume_sum ** 2
+
     num_views = len(src_feats) + 1
 
-    # ---- PLANE SWEEP ----
+    # ===============================
+    # Warp each source view
+    # ===============================
     for i, src_feat in enumerate(src_feats):
 
-        print(f">>> Processing source view {i}")
+        ext_target = extrinsics[:, i + 1].to(torch.float32)
+        ext_source_inv = torch.inverse(extrinsics[:, 0].to(torch.float32))
 
-        src_feat = src_feat.float()
+        T_rel = torch.matmul(ext_target, ext_source_inv)
 
-        # Ensure same resolution
-        if src_feat.shape[-2:] != (H, W):
-            print("Resizing src_feat:", src_feat.shape[-2:], "?", (H, W))
-            src_feat = F.interpolate(
-                src_feat, size=(H, W),
-                mode='bilinear', align_corners=True
-            )
+        pts = points_ref.view(B, 3, 1, HW).repeat(1, 1, D, 1)
+        depth = depth_values.view(B, 1, D, 1).to(torch.float32)
 
-        # Relative pose: T_src * inv(T_ref)
-        t_rel = torch.matmul(
-            extrinsics[:, i + 1],
-            torch.inverse(extrinsics[:, 0])
-        )
+        pts_3d = pts * depth
 
-        # Expand rays + depth
-        p_unit = points_ref_unit.reshape(B, 3, 1, HW).expand(-1, -1, D, -1)
-        d_vals = depth_values.reshape(B, 1, D, 1).expand(-1, 3, -1, HW)
+        # ---- Homogeneous coordinates ----
+        ones = torch.ones((B, 1, D, HW), device=device, dtype=torch.float32)
+        pts_3d = torch.cat([pts_3d, ones], dim=1)
 
-        pts_3d = p_unit * d_vals
+        pts_3d = pts_3d.permute(0, 2, 1, 3).contiguous().view(B * D, 4, HW)
 
-        # Flatten
-        pts_3d_flat = pts_3d.permute(0, 2, 1, 3).reshape(B * D, 3, HW)
+        T = T_rel.unsqueeze(1).repeat(1, D, 1, 1).view(B * D, 4, 4)
+        K_expand = K.unsqueeze(1).repeat(1, D, 1, 1).view(B * D, 3, 3)
 
-        ones = torch.ones((B * D, 1, HW), device=device)
-        pts_3d_h = torch.cat([pts_3d_flat, ones], dim=1)
+        # ---- Projection ----
+        cam_points = torch.matmul(T, pts_3d)[:, :3]
+        proj = torch.matmul(K_expand, cam_points)
 
-        # Expand transforms
-        t_rel_exp = t_rel.unsqueeze(1).expand(B, D, 4, 4).reshape(B * D, 4, 4)
-        K_exp = curr_K.unsqueeze(1).expand(B, D, 3, 3).reshape(B * D, 3, 3)
+        proj_z = proj[:, 2].clamp(min=1e-3)
 
-        # Project
-        proj = torch.matmul(t_rel_exp, pts_3d_h)[:, :3]
-        proj = torch.matmul(K_exp, proj)
+        u = proj[:, 0] / proj_z
+        v = proj[:, 1] / proj_z
 
-        # Normalize
-        u = proj[:, 0] / (proj[:, 2] + 1e-7)
-        v = proj[:, 1] / (proj[:, 2] + 1e-7)
+        # ===============================
+        # FIX 2: Validity mask (CRITICAL)
+        # ===============================
+        u_norm = (2 * u / (W - 1) - 1)
+        v_norm = (2 * v / (H - 1) - 1)
 
-        u_norm = (2.0 * u / (W - 1) - 1.0).reshape(B, D, H, W)
-        v_norm = (2.0 * v / (H - 1) - 1.0).reshape(B, D, H, W)
+        valid_mask = (
+            (u_norm > -1) & (u_norm < 1) &
+            (v_norm > -1) & (v_norm < 1) &
+            (proj_z > 1e-3)
+        ).float()
 
-        # Sampling
-        sampling_grid = torch.stack([u_norm, v_norm], dim=-1)
-        sampling_grid = sampling_grid.reshape(B, D * H, W, 2)
+        u_norm = u_norm.view(B, D, H, W)
+        v_norm = v_norm.view(B, D, H, W)
+        valid_mask = valid_mask.view(B, D, H, W)
 
-        warped_feat = F.grid_sample(
+        grid = torch.stack([u_norm, v_norm], dim=-1).view(B, D * H, W, 2)
+
+        # ---- Warp ----
+        warped = F.grid_sample(
             src_feat,
-            sampling_grid,
+            grid,
             mode='bilinear',
             padding_mode='zeros',
             align_corners=True
-        )
+        ).view(B, C, D, H, W)
 
-        warped_feat = warped_feat.reshape(B, C, D, H, W)
+        # ===============================
+        # FIX 3: Apply mask
+        # ===============================
+        warped = warped * valid_mask.unsqueeze(1)
 
-        # Accumulate
-        volume_sum += warped_feat
-        volume_sq_sum += warped_feat ** 2
+        warped_fp32 = warped.to(torch.float32)
 
-    # ---- VARIANCE COST ----
+        volume_sum = volume_sum + warped_fp32
+        volume_sq_sum = volume_sq_sum + (warped_fp32 ** 2)
+
+    # ===============================
+    # Variance cost
+    # ===============================
     avg = volume_sum / num_views
-    cost_volume = (volume_sq_sum / num_views) - (avg ** 2)
+    cost = (volume_sq_sum / num_views) - (avg ** 2)
 
-    print(">>> build_cost_volume SUCCESS")
+    cost = cost.clamp(min=0.0).to(ref_feat.dtype)
 
-    return cost_volume
+    return cost
 
 
-class CostRegTransformer(nn.Module):
-    def __init__(self, in_ch):
-        super(CostRegTransformer, self).__init__()
-
-        self.conv_stack = nn.Sequential(
-            nn.Conv3d(in_ch, 16, 3, padding=1),
-            nn.BatchNorm3d(16),
-            nn.ReLU(True),
-
-            nn.Conv3d(16, 16, 3, padding=1),
-            nn.BatchNorm3d(16),
-            nn.ReLU(True),
-
-            nn.Conv3d(16, 1, 3, padding=1)
+# ===============================
+# BLOCK
+# ===============================
+class Conv3dBlock(nn.Module):
+    def __init__(self, in_ch, out_ch, stride=1):
+        super().__init__()
+        self.conv = nn.Sequential(
+            nn.Conv3d(in_ch, out_ch, 3, stride=stride, padding=1, bias=False),
+            nn.BatchNorm3d(out_ch, eps=1e-5),
+            nn.ReLU(inplace=True)
         )
 
     def forward(self, x):
-        return self.conv_stack(x).squeeze(1)
+        return self.conv(x)
+
+
+# ===============================
+# REGULARIZER
+# ===============================
+class CostRegTransformer(nn.Module):
+    def __init__(self, in_ch):
+        super().__init__()
+
+        self.conv0 = Conv3dBlock(in_ch, 8)
+        self.conv1 = Conv3dBlock(8, 16, stride=2)
+        self.conv2 = Conv3dBlock(16, 32, stride=2)
+
+        self.up1 = nn.ConvTranspose3d(32, 16, 3, stride=2, padding=1)
+        self.up0 = nn.ConvTranspose3d(16, 8, 3, stride=2, padding=1)
+
+        self.prob = nn.Conv3d(8, 1, 3, padding=1)
+
+    def forward(self, x):
+        c0 = self.conv0(x)
+        c1 = self.conv1(c0)
+        c2 = self.conv2(c1)
+
+        u1 = self.up1(c2)
+        if u1.shape != c1.shape:
+            u1 = F.interpolate(u1, size=c1.shape[2:], mode='trilinear', align_corners=False)
+        u1 = u1 + c1
+
+        u0 = self.up0(u1)
+        if u0.shape != c0.shape:
+            u0 = F.interpolate(u0, size=c0.shape[2:], mode='trilinear', align_corners=False)
+        u0 = u0 + c0
+
+        out = self.prob(u0)
+        return out.squeeze(1)

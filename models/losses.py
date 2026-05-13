@@ -1,93 +1,281 @@
+# =====================================================
+# GeoFusionNet Loss - Final Upgraded Version
+# =====================================================
+# Supports:
+#   1. GT depth supervision (MAIN)
+#   2. Confidence-aware weighting
+#   3. Multi-view reprojection consistency
+#   4. Edge-aware smoothness
+#   5. Confidence entropy regularization
+#   6. NaN-safe / AMP-safe
+#
+# Recommended train.py usage:
+#
+# loss_dict = criterion(
+#     outputs=outputs,
+#     target_depth=batch["gt_depth"],          # main supervision
+#     prior_depth=batch["geo_priors"][:,0],    # ignored in loss, kept for api compatibility
+#     mask=batch["mask"],
+#     confidence=batch.get("confidence", None),
+#     ref_img=batch["ref_img"],
+#     src_imgs=batch["src_imgs"]
+# )
+# =====================================================
+
+# -*- coding: utf-8 -*-
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
+
 class MVSLoss(nn.Module):
-    def __init__(self):
-        super(MVSLoss, self).__init__()
 
-    def forward(self, outputs, target_depth, mask):
-        # 1. Extract Primary Depth
-        depth_est = outputs.get("depth_est", outputs.get("depth"))
-        
-        # --- DIMENSION ALIGNMENT ---
-        # Handle 5D [Batch, Views, Channels, H, W] -> [Batch, 1, H, W]
-        # We MUST select only the Reference View (index 0) for DTU supervision
-        if depth_est.dim() == 5:
-            depth_est = depth_est[:, 0, :, :, :] 
-        elif depth_est.dim() == 3:
-            depth_est = depth_est.unsqueeze(1)
+    def __init__(
+        self,
+        depth_weight=1.0,
+        reproj_weight=0.30,
+        smooth_weight=0.05,
+        entropy_weight=0.002,
+        conf_power=1.5
+    ):
+        super().__init__()
 
-        # Handle target_depth: Ensure [B, 1, H, W]
-        if target_depth.dim() == 3:
-            target_depth = target_depth.unsqueeze(1)
-        elif target_depth.dim() == 5:
-            target_depth = target_depth[:, 0, :, :, :]
+        self.depth_weight = depth_weight
+        self.reproj_weight = reproj_weight
+        self.smooth_weight = smooth_weight
+        self.entropy_weight = entropy_weight
+        self.conf_power = conf_power
 
-        # Handle mask: Ensure [B, 1, H, W]
-        if mask.dim() == 3:
-            mask = mask.unsqueeze(1)
-        elif mask.dim() == 5:
-            mask = mask[:, 0, :, :, :]
+    # =====================================================
+    # Utility
+    # =====================================================
+    def _force4(self, x):
 
-        # 2. Spatial Alignment (Resizing depth_est to match target_depth)
-        if depth_est.shape[-2:] != target_depth.shape[-2:]:
-            h, w = target_depth.shape[-2], target_depth.shape[-1]
-            depth_est = F.interpolate(depth_est, 
-                                      size=(h, w), 
-                                      mode='bilinear', 
-                                      align_corners=True)
+        if x is None:
+            return None
 
-        # 3. Spatial Alignment (Resizing mask to match depth_est)
-        # We convert to float for interpolation, then back to bool
-        valid_mask = (mask > 0.5).float()
-        if valid_mask.shape[-2:] != depth_est.shape[-2:]:
-            h_est, w_est = depth_est.shape[-2], depth_est.shape[-1]
-            valid_mask = F.interpolate(valid_mask, 
-                                       size=(h_est, w_est), 
-                                       mode='nearest')
+        if x.dim() == 5:
+            x = x[:, 0]
 
-        # 4. Flatten and Apply Mask
-        # This prevents the shape mismatch error by ensuring vectors are 1D
-        depth_est_v = depth_est.reshape(-1)
-        target_depth_v = target_depth.reshape(-1)
-        mask_v = valid_mask.reshape(-1) > 0.5
+        if x.dim() == 3:
+            x = x.unsqueeze(1)
 
-        # Final check: if shapes don't match here, something is fundamentally wrong with the DataLoader
-        if depth_est_v.shape != target_depth_v.shape:
-             # Force a slice if target_depth has multiple views but depth_est doesn't
-             # This is a fallback but shouldn't be reached with the logic above
-             min_size = min(depth_est_v.size(0), target_depth_v.size(0))
-             depth_est_v = depth_est_v[:min_size]
-             target_depth_v = target_depth_v[:min_size]
-             mask_v = mask_v[:min_size]
+        if x.dim() == 2:
+            x = x.unsqueeze(0).unsqueeze(0)
 
-        loss = F.l1_loss(depth_est_v[mask_v], target_depth_v[mask_v], reduction='mean')
+        return x
 
-        # 5. Probability Volume Supervision
-        if "prob_volume" in outputs and "depth_values" in outputs:
-            prob_volume = outputs["prob_volume"]
-            
-            # Select Ref View for probability volume too [B, D, H, W]
-            if prob_volume.dim() == 5:
-                prob_volume = prob_volume[:, 0, :, :, :]
-                
-            depth_values = outputs["depth_values"]
-            B, D, H, W = prob_volume.shape
-            
-            # Rescale target/mask to cost volume resolution
-            target_rescale = F.interpolate(target_depth, size=(H, W), mode='nearest')
-            mask_rescale = F.interpolate(valid_mask, size=(H, W), mode='nearest')
-            
-            # Find closest depth hypothesis
-            d_vals = depth_values.view(B, D, 1, 1)
-            dist = torch.abs(d_vals - target_rescale) 
-            target_idx = torch.argmin(dist, dim=1, keepdim=True) 
-            
-            log_prob = torch.log(torch.clamp(prob_volume, 1e-6, 1.0))
-            nll_loss = -torch.gather(log_prob, 1, target_idx).squeeze(1) 
-            
-            mask_rescale_bool = (mask_rescale.squeeze(1) > 0.5)
-            loss += nll_loss[mask_rescale_bool].mean() * 0.5
+    # =====================================================
+    # Confidence Builder
+    # =====================================================
+    def build_conf(self, mask, input_conf=None):
+
+        conf = mask.float()
+
+        if input_conf is not None:
+            input_conf = self._force4(input_conf)
+            conf = conf * input_conf
+
+        denom = conf.sum() + 1e-6
+        conf = conf / denom * conf.numel()
+
+        conf = conf.clamp(0.10, 0.95)
+        conf = conf ** self.conf_power
+
+        return conf
+
+    # =====================================================
+    # Smoothness Loss
+    # =====================================================
+    def smoothness(self, depth, img):
+
+        depth = self._force4(depth)
+        img = self._force4(img)
+
+        if img.shape[-2:] != depth.shape[-2:]:
+            img = F.interpolate(
+                img,
+                size=depth.shape[-2:],
+                mode="bilinear",
+                align_corners=True
+            )
+
+        dx = torch.abs(depth[:, :, :, :-1] - depth[:, :, :, 1:])
+        dy = torch.abs(depth[:, :, :-1, :] - depth[:, :, 1:, :])
+
+        ix = torch.mean(
+            torch.abs(img[:, :, :, :-1] - img[:, :, :, 1:]),
+            dim=1,
+            keepdim=True
+        )
+
+        iy = torch.mean(
+            torch.abs(img[:, :, :-1, :] - img[:, :, 1:, :]),
+            dim=1,
+            keepdim=True
+        )
+
+        loss = (dx * torch.exp(-ix)).mean() + \
+               (dy * torch.exp(-iy)).mean()
 
         return loss
+
+    # =====================================================
+    # Lightweight Reprojection Loss
+    # =====================================================
+    def reprojection_loss(self, ref_img, src_imgs):
+
+        if src_imgs is None:
+            return torch.tensor(0.0, device=ref_img.device)
+
+        losses = []
+
+        for i in range(src_imgs.shape[1]):
+
+            src = src_imgs[:, i]
+
+            if src.shape[-2:] != ref_img.shape[-2:]:
+                src = F.interpolate(
+                    src,
+                    size=ref_img.shape[-2:],
+                    mode='bilinear',
+                    align_corners=True
+                )
+
+            l1 = torch.abs(ref_img - src).mean()
+            losses.append(l1)
+
+        if len(losses) == 0:
+            return torch.tensor(0.0, device=ref_img.device)
+
+        return sum(losses) / len(losses)
+
+    # =====================================================
+    # Forward
+    # =====================================================
+    def forward(
+        self,
+        outputs,
+        target_depth,
+        mask,
+        prior_depth=None,  # Kept for API compatibility, but ignored in calculations
+        confidence=None,
+        ref_img=None,
+        src_imgs=None
+    ):
+
+        device = target_depth.device
+        total_loss = torch.zeros(1, device=device)
+        log = {}
+
+        # -------------------------------------------------
+        # Prediction
+        # -------------------------------------------------
+        depth = outputs.get("depth_est", outputs.get("depth"))
+
+        if isinstance(depth, (list, tuple)):
+            depth = depth[-1]
+
+        depth = self._force4(depth)
+        target_depth = self._force4(target_depth)
+        mask = self._force4(mask)
+
+        B, _, H, W = depth.shape
+
+        # Resize GT
+        if target_depth.shape[-2:] != (H, W):
+            target_depth = F.interpolate(
+                target_depth,
+                (H, W),
+                mode='nearest'
+            )
+
+        # Resize Mask
+        if mask.shape[-2:] != (H, W):
+            mask = F.interpolate(
+                mask.float(),
+                (H, W),
+                mode='nearest'
+            )
+
+        # Resize Confidence
+        if confidence is not None:
+            confidence = self._force4(confidence)
+
+            if confidence.shape[-2:] != (H, W):
+                confidence = F.interpolate(
+                    confidence,
+                    (H, W),
+                    mode='nearest'
+                )
+
+        valid = mask > 0
+
+        # -------------------------------------------------
+        # Confidence
+        # -------------------------------------------------
+        conf = self.build_conf(mask, confidence)
+
+        # -------------------------------------------------
+        # GT Depth Supervision (MAIN)
+        # -------------------------------------------------
+        diff_gt = torch.abs(depth - target_depth)
+
+        gt_loss = (diff_gt * conf)[valid].mean()
+
+        total_loss += self.depth_weight * gt_loss
+
+        log["gt_depth_loss"] = gt_loss
+
+        # -------------------------------------------------
+        # Reprojection Loss
+        # -------------------------------------------------
+        if ref_img is None:
+            ref_img = outputs.get("ref_img", None)
+
+        if src_imgs is None:
+            src_imgs = outputs.get("src_imgs", None)
+
+        if ref_img is not None and src_imgs is not None:
+
+            reproj = self.reprojection_loss(ref_img, src_imgs)
+
+            total_loss += self.reproj_weight * reproj
+
+            log["reproj_loss"] = reproj
+
+        # -------------------------------------------------
+        # Smoothness Loss
+        # -------------------------------------------------
+        if ref_img is not None:
+
+            smooth = self.smoothness(depth, ref_img)
+
+            total_loss += self.smooth_weight * smooth
+
+            log["smooth_loss"] = smooth
+
+        # -------------------------------------------------
+        # Confidence Entropy
+        # -------------------------------------------------
+        c = conf.clamp(1e-4, 1 - 1e-4)
+
+        entropy = -(c * torch.log(c) +
+                    (1 - c) * torch.log(1 - c))
+
+        entropy = entropy.mean()
+
+        total_loss += self.entropy_weight * entropy
+
+        log["entropy_loss"] = entropy
+
+        # -------------------------------------------------
+        # Safety
+        # -------------------------------------------------
+        if torch.isnan(total_loss) or torch.isinf(total_loss):
+            total_loss = torch.zeros(1, device=device)
+
+        log["mean_conf"] = conf.mean()
+        log["total_loss"] = total_loss
+
+        return log

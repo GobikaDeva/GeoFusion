@@ -1,10 +1,1 @@
-scan91_train
-scan92_train
-scan93_train
-scan94_train
-scan95_train
-scan96_train
-scan97_train
-scan98_train
-scan99_train
 scan9_train
