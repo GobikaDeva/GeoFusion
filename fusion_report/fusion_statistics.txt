@@ -1,0 +1,22 @@
+============================================================
+GeoFusionNet Fusion Summary
+============================================================
+
+Total scans           : 22
+Average points        : 61993.9
+Maximum points        : 145228
+Minimum points        : 821
+Average confidence    : 0.7429
+
+Best scan             : scan114 (145228)
+Worst scan            : scan77 (821)
+
+============================================================
+Low Reconstruction Scans (<20k)
+============================================================
+scan12        18550
+scan34        12707
+scan48        10134
+scan62         5512
+scan75         9783
+scan77          821

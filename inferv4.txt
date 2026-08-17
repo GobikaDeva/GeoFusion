@@ -1,0 +1,29 @@
+[SYSTEM] Production Pipeline Execution Context: cuda
+
+Processing Group Scan Instance: scan1
+Logits Std: 4.225435733795166
+Prob Max: 0.9998094439506531
+Prob Mean: 0.005208334419876337
+Entropy: 0.024828454479575157
+
+========== CONFIDENCE DEBUG ==========
+Top1 Mean : 0.990501344203949
+Top1 Max  : 0.9998094439506531
+Top2 Mean : 0.00922517478466034
+Top2 Max  : 0.49990496039390564
+Confidence Mean : 0.9812760353088379
+Confidence Max  : 0.9998084306716919
+======================================
+Logits Std: 4.4181013107299805
+Prob Max: 0.9998094439506531
+Prob Mean: 0.005208334419876337
+Entropy: 0.026303252205252647
+
+========== CONFIDENCE DEBUG ==========
+Top1 Mean : 0.9903627634048462
+Top1 Max  : 0.9998094439506531
+Top2 Mean : 0.009376291185617447
+Top2 Max  : 0.49990496039390564
+Confidence Mean : 0.9809865355491638
+Confidence Max  : 0.9998084306716919
+======================================

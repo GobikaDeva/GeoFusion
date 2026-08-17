@@ -1,0 +1,1000 @@
+  828  [DEBUG] depth stats: 446.4031982421875 1073.88525390625 593.8154296875
+  829  [DEBUG] depth stats: 429.1407165527344 1048.9771728515625 562.6901245117188
+  830  [DEBUG] depth stats: 409.991943359375 1007.1136474609375 536.4691162109375
+  831  [DEBUG] depth stats: 389.37835693359375 948.7949829101562 498.13427734375
+  832  [DEBUG] depth stats: 368.1219177246094 902.9948120117188 462.14080810546875
+  833  [DEBUG] depth stats: 347.1552734375 834.677734375 441.4043884277344
+  834  [DEBUG] depth stats: 327.3814697265625 784.8240356445312 412.2637634277344
+  835  [DEBUG] depth stats: 310.05035400390625 735.1034545898438 374.41302490234375
+  836  [INFO] Processing scan99_train
+  837  [DEBUG] depth stats: 96.21435546875 245.24139404296875 140.95404052734375
+  838  [DEBUG] depth stats: 154.91702270507812 387.9801025390625 236.99380493164062
+  839  [DEBUG] depth stats: 203.99331665039062 521.9375610351562 313.4669494628906
+  840  [DEBUG] depth stats: 239.79244995117188 588.3138427734375 335.07354736328125
+  841  [DEBUG] depth stats: 258.84490966796875 618.8846435546875 344.90386962890625
+  842  [DEBUG] depth stats: 308.6629943847656 730.513427734375 416.47509765625
+  843  [DEBUG] depth stats: 294.0290832519531 728.059814453125 401.1451416015625
+  844  [DEBUG] depth stats: 270.5144958496094 686.3900146484375 400.44830322265625
+  845  [DEBUG] depth stats: 238.26303100585938 600.008056640625 377.504150390625
+  846  [DEBUG] depth stats: 199.27635192871094 512.8779296875 324.96722412109375
+  847  [DEBUG] depth stats: 155.3439178466797 400.353271484375 240.3347625732422
+  848  [DEBUG] depth stats: 153.15859985351562 386.101318359375 221.55288696289062
+  849  [DEBUG] depth stats: 186.777587890625 472.68670654296875 281.6499938964844
+  850  [DEBUG] depth stats: 221.98764038085938 571.8905639648438 342.6607360839844
+  851  [DEBUG] depth stats: 256.0003356933594 641.77392578125 424.28204345703125
+  852  [DEBUG] depth stats: 287.2203063964844 735.85302734375 465.640625
+  853  [DEBUG] depth stats: 313.7809753417969 803.7467041015625 472.5684509277344
+  854  [DEBUG] depth stats: 334.9250183105469 830.6474609375 464.7621154785156
+  855  [DEBUG] depth stats: 350.6109924316406 821.7650146484375 520.7955322265625
+  856  [DEBUG] depth stats: 401.9845275878906 966.2022094726562 632.4591064453125
+  857  [DEBUG] depth stats: 390.55487060546875 918.854248046875 589.2438354492188
+  858  [DEBUG] depth stats: 374.88262939453125 942.4158935546875 524.0443115234375
+  859  [DEBUG] depth stats: 355.48236083984375 892.5911865234375 522.2702026367188
+  860  [DEBUG] depth stats: 332.6631164550781 855.044677734375 536.7656860351562
+  861  [DEBUG] depth stats: 306.40826416015625 768.0614624023438 476.15167236328125
+  862  [DEBUG] depth stats: 278.4759521484375 701.6126708984375 451.92144775390625
+  863  [DEBUG] depth stats: 249.84339904785156 626.86083984375 391.6573486328125
+  864  [DEBUG] depth stats: 222.3022003173828 562.372802734375 325.73333740234375
+  865  [DEBUG] depth stats: 253.8590545654297 633.3590087890625 369.23382568359375
+  866  [DEBUG] depth stats: 273.62261962890625 688.0446166992188 426.77789306640625
+  867  [DEBUG] depth stats: 296.31109619140625 745.4625854492188 489.4203186035156
+  868  [DEBUG] depth stats: 320.4529724121094 811.4051513671875 516.8626708984375
+  869  [DEBUG] depth stats: 344.656982421875 866.1688232421875 523.8590698242188
+  870  [DEBUG] depth stats: 368.00970458984375 960.5828247070312 550.9373168945312
+  871  [DEBUG] depth stats: 389.2751159667969 999.3277587890625 554.7277221679688
+  872  [DEBUG] depth stats: 408.0384826660156 1085.09716796875 549.9255981445312
+  873  [DEBUG] depth stats: 424.1256103515625 1079.1005859375 557.7861938476562
+  874  [DEBUG] depth stats: 437.0500793457031 1054.2666015625 606.3875732421875
+  875  [DEBUG] depth stats: 483.27294921875 1214.511474609375 592.2210693359375
+  876  [DEBUG] depth stats: 473.767578125 1178.3076171875 580.4224853515625
+  877  [DEBUG] depth stats: 461.4444274902344 1182.5997314453125 604.3616333007812
+  878  [DEBUG] depth stats: 446.42291259765625 1156.51416015625 618.0017700195312
+  879  [DEBUG] depth stats: 429.14697265625 1076.622314453125 633.0862426757812
+  880  [DEBUG] depth stats: 409.9929504394531 1022.4893798828125 647.7369995117188
+  881  [DEBUG] depth stats: 389.3785400390625 997.6223754882812 644.5490112304688
+  882  [DEBUG] depth stats: 368.1222229003906 953.8710327148438 621.4061279296875
+  883  [DEBUG] depth stats: 347.156005859375 907.59326171875 612.84912109375
+  884  [DEBUG] depth stats: 327.4075012207031 825.562744140625 573.6594848632812
+  885  [DEBUG] depth stats: 310.0602722167969 780.6649169921875 504.7696838378906
+  886  [INFO] Processing scan9_train
+  887  [DEBUG] depth stats: 96.21435546875 246.71871948242188 140.94888305664062
+  888  [DEBUG] depth stats: 154.91702270507812 387.73681640625 240.62753295898438
+  889  [DEBUG] depth stats: 203.99331665039062 516.1307373046875 335.17645263671875
+  890  [DEBUG] depth stats: 239.79244995117188 614.1869506835938 402.14239501953125
+  891  [DEBUG] depth stats: 258.84490966796875 665.7929077148438 405.40386962890625
+  892  [DEBUG] depth stats: 308.6629943847656 798.782958984375 481.1344299316406
+  893  [DEBUG] depth stats: 294.0290832519531 754.87841796875 464.63165283203125
+  894  [DEBUG] depth stats: 270.5144958496094 671.3519287109375 429.2509765625
+  895  [DEBUG] depth stats: 238.26303100585938 596.99072265625 411.4339294433594
+  896  [DEBUG] depth stats: 199.27635192871094 502.66571044921875 327.19219970703125
+  897  [DEBUG] depth stats: 155.3439178466797 392.793212890625 246.8400115966797
+  898  [DEBUG] depth stats: 153.15859985351562 383.98223876953125 222.05224609375
+  899  [DEBUG] depth stats: 186.777587890625 467.0694274902344 305.80975341796875
+  900  [DEBUG] depth stats: 221.98764038085938 565.1245727539062 373.94696044921875
+  901  [DEBUG] depth stats: 255.9857635498047 645.16259765625 455.7647399902344
+  902  [DEBUG] depth stats: 287.22015380859375 712.4902954101562 500.18475341796875
+  903  [DEBUG] depth stats: 313.78094482421875 793.20654296875 521.9263305664062
+  904  [DEBUG] depth stats: 334.9250183105469 859.5828857421875 513.5750732421875
+  905  [DEBUG] depth stats: 350.6109924316406 916.7950439453125 545.06298828125
+  906  [DEBUG] depth stats: 401.9845275878906 1035.4454345703125 569.6336059570312
+  907  [DEBUG] depth stats: 390.55487060546875 978.2786865234375 571.1319580078125
+  908  [DEBUG] depth stats: 374.88262939453125 924.55908203125 582.3063354492188
+  909  [DEBUG] depth stats: 355.48223876953125 882.878662109375 600.6047973632812
+  910  [DEBUG] depth stats: 332.63848876953125 834.8324584960938 610.4488525390625
+  911  [DEBUG] depth stats: 306.4225769042969 773.0533447265625 561.5570068359375
+  912  [DEBUG] depth stats: 278.4717712402344 692.493896484375 510.47991943359375
+  913  [DEBUG] depth stats: 249.84336853027344 622.210205078125 456.9918518066406
+  914  [DEBUG] depth stats: 222.3022003173828 553.7266235351562 395.54730224609375
+  915  cd Research_Gobika/GeoFusion
+  916  conda activate geofusion
+  917  python test_fusion.py   --data_path ./data/DTU   --list_file ./lists/val.txt   --checkpoint checkpoints/geofusion_epoch_14.pth   --img_scale 0.5   --n_views 3
+  918  python eval_dtu.py 
+  919  python eval_dtu.py   --pred ./outputs/<scan_name>/fused.ply \
+  920  history
+  921  find . -name "*.ply"
+  922  python eval_dtu.py --pred fused_val.ply --gt datasets/Points/Points/stl/stl009_total.ply 
+  923  nohup python -u train_geofusionnet.py   --data_path ./data/DTU   --train_list lists/train.txt   --val_list lists/val.txt   --batch_size 1   --accum_steps 4   --img_scale 0.25   --step_size 10   --resume checkpoints/geofusion_epoch_14.pth > train_geofusion_resume.log 2>&1 &
+  924  python test_fusion.py   --data_path ./data/DTU   --list_file ./lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.5   --n_views 3
+  925  cd Research_Gobika/GeoFusion
+  926  conda activate geofusion
+  927  python test_fusion.py   --data_path ./data/DTU   --list_file ./lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.5   --n_views 3
+  928  python eval_dtu.py --pred fused_val.ply --gt datasets/Points/Points/stl/stl009_total.ply 
+  929  cd Research_Gobika/GeoFusion
+  930  conda activate geofusion
+  931  python test_fusion.py   --data_path ./data/DTU   --list_file ./lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.5   --n_views 3
+  932  python eval_dtu.py --pred fused_val.ply --gt datasets/Points/Points/stl/stl009_total.ply 
+  933  cd Research_Gobika/GeoFusion
+  934  conda activate geofusion
+  935  # -*- coding: utf-8 -*-
+  936  import os
+  937  import glob
+  938  import torch
+  939  import numpy as np
+  940  import cv2
+  941  from tqdm import tqdm
+  942  from models.network import GeoFusionNet
+  943  # -------------------------
+  944  # Utils
+  945  # -------------------------
+  946  def read_scan_list(list_file):
+  947  def find_images(scan_path):
+  948  def load_image(path, scale):
+  949  def build_geo_prior(img):
+  950  def load_camera(cam_file):
+  951  def load_pairs(pair_file):
+  952  def compute_depth_range(K, E):
+  953  def depth_to_world(depth, K, E, confidence=None, conf_thresh=0.8):
+  954  def filter_point_cloud(points, colors):
+  955  def save_ply(points, colors, filename):
+  956  # -------------------------
+  957  # Main
+  958  def test(args):
+  959  python test_fusion.py   --data_path ./data/DTU   --list_file ./lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.5   --n_views 3
+  960  cd Research_Gobika/GeoFusion
+  961  conda activate geofusion
+  962  python test_fusion.py   --data_path ./data/DTU   --list_file ./lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.5   --n_views 3
+  963  vi test_fusion.py 
+  964  python test_fusion.py   --data_path ./data/DTU   --list_file ./lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.5   --n_views 3
+  965  vi test_fusion.py 
+  966  python test_fusion.py   --data_path ./data/DTU   --list_file ./lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.5   --n_views 3
+  967  python eval_dtu.py --pred fused_val.ply --gt datasets/Points/Points/stl/stl009_total.ply 
+  968  python test_fusion.py   --data_path ./data/DTU   --list_file ./lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.5   --n_views 3
+  969  python eval_dtu.py --pred fused_val.ply --gt datasets/Points/Points/stl/stl009_total.ply 
+  970  cd Research_Gobika/GeoFusion
+  971  conda activate geofusion
+  972  pip install open3d numpy scipy
+  973  python eval_dtu_new.py --pred fused_val.ply --gt datasets/Points/Points/stl/stl009_total.ply 
+  974  cd Research_Gobika/GeoFusion
+  975  conda activate geofusion
+  976  cd Research_Gobika/GeoFusion
+  977  conda activate geofusion
+  978  python test_geofusionnet_fusion.py ^
+  979  --data_path C:\Research\Dataset\DTU\MVS_Data ^
+  980  --list_file lists\test.txt ^
+  981  --checkpoint checkpoints\best_model.pth ^
+  982  --img_scale 0.5 ^
+  983  python test_geofusionnet_fusion.py ^
+  984  --data_path C:\Research\Dataset\DTU\MVS_Data ^
+  985  --list_file lists\test.txt ^
+  986  --checkpoint checkpoints\best_model.pth ^
+  987  --img_scale 0.5 ^
+  988  python test_geofusionnet_fusion.py --data_path C:\Research\Dataset\DTU\MVS_Data --list_file lists\test.txt --checkpoint checkpoints\best_model.pth --img_scale 0.5 --n_views 5
+  989  iconv -f WINDOWS-1252 -t UTF-8 test_geofusionnet_fusion.py -o fixed.py
+  990  mv fixed.py test_geofusionnet_fusion.py
+  991  python test_geofusionnet_fusion.py --data_path C:\Research\Dataset\DTU\MVS_Data --list_file lists\test.txt --checkpoint checkpoints\best_model.pth --img_scale 0.5 --n_views 5
+  992  python test_geofusionnet_fusion.py --data_path C:\Research\Dataset\DTU\MVS_Data --list_file lists\test.txt --checkpoint checkpoints/geofusion_epoch_49.pth --img_scale 0.5 --n_views 5
+  993  python test_geofusionnet_fusion.py --data_path C:\Research\Dataset\DTU\MVS_Data --list_file lists/val.txt --checkpoint checkpoints/geofusion_epoch_49.pth --img_scale 0.5 --n_views 5
+  994  python test_geofusionnet_fusion.py --data_path data\DTU\ --list_file lists/val.txt --checkpoint checkpoints/geofusion_epoch_49.pth --img_scale 0.5 --n_views 5
+  995  python test_geofusionnet_fusion.py --data_path data/DTU/ --list_file lists/val.txt --checkpoint checkpoints/geofusion_epoch_49.pth --img_scale 0.5 --n_views 5
+  996  nohup python -u eval_geofusion_corrected.py   --data_path ./data/DTU   --list_file lists/val.txt   --checkpoint checkpoints/geofusionnet_latest.ckpt   --img_scale 0.25   --n_views 5 python test_geofusionnet_fusion.py --data_path data\DTU\ --list_file lists/val.txt --checkpoint checkpoints/geofusion_epoch_49.pth --img_scale 0.5 --n_views 5
+  997  nohup python -u test_geofusionnet_fusion.py --data_path ./data/DTU   --list_file lists/val.txt   --checkpoint checkpoints/geofusionnet_latest.ckpt   --img_scale 0.25   --n_views 5 python test_geofusionnet_fusion.py --data_path data\DTU\ --list_file lists/val.txt --checkpoint checkpoints/geofusion_epoch_49.pth --img_scale 0.5 --n_views 5
+  998  nohup python -u test_geofusionnet_fusion.py --data_path ./data/DTU   --list_file lists/val.txt   --checkpoint checkpoints/geofusionnet_latest.ckpt   --img_scale 0.25   --n_views 5
+  999  tail -f nohup.out
+ 1000  nohup python -u test_geofusionnet_fusion.py --data_path ./data/DTU   --list_file lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.25   --n_views 5
+ 1001  nvidia-smi
+ 1002  tail -50 nohup.out
+ 1003  nohup python -u test_geofusionnet_fusion.py --data_path ./data/DTU   --list_file lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.25   --n_views 5
+ 1004  tail -20 fusion_retry.log
+ 1005  nohup python -u test_geofusionnet_fusion.py --data_path ./data/DTU   --list_file lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.25   --n_views 5 > fusion_retry.log 2>&1 &
+ 1006  tail -20 fusion_retry.log
+ 1007  cd Research_Gobika/GeoFusion
+ 1008  conda activate geofusion
+ 1009  nohup python -u test_geofusionnet_fusion.py --data_path ./data/DTU   --list_file lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.25   --n_views 5 > fusion_retry.log 2>&1 &
+ 1010  cd Research_Gobika/GeoFusion
+ 1011  conda activate geofusion
+ 1012  nohup python -u test_geofusionnet_fusion.py --data_path ./data/DTU   --list_file lists/val.txt   --checkpoint checkpoints/geofusion_epoch_49.pth   --img_scale 0.25   --n_views 5 > fusion_retry.log 2>&1 &
+ 1013  cd Research_Gobika/GeoFusion
+ 1014  conda activate geofusion
+ 1015  python test_fusion.py   --data_path ./data/DTU   --list_file ./lists/test.txt   --checkpoint ./checkpoints/geofusion_epoch_14.pth   --img_scale 0.25   --n_views 5   --conf 0.40   --geo_thresh 2.0   --vote 1 \
+ 1016  python test_geofusionnet_fusion.py   --data_path ./data/DTU   --list_file ./lists/test.txt   --checkpoint ./checkpoints/geofusion_epoch_49.pth   --img_scale 0.25   --n_views 5   --conf 0.40   --geo_thresh 2.0   --vote 1 \
+ 1017  python test_geofusionnet_fusion.py   --data_path ./data/DTU   --list_file ./lists/test.txt   --checkpoint ./checkpoints/geofusion_epoch_49.pth   --img_scale 0.25   --n_views 5   --conf 0.40   --geo_thresh 2.0   --vote 1 
+ 1018  python test_geofusionnet_fusion.py   --data_path ./data/DTU   --list_file ./lists/val.txt   --checkpoint ./checkpoints/geofusion_epoch_49.pth   --img_scale 0.25   --n_views 5   --conf 0.40   --geo_thresh 2.0   --vote 1 
+ 1019  cd Research_Gobika/GeoFusion
+ 1020  conda activate geofusion
+ 1021  python test_geofusionnet_fusion.py   --data_path ./data/DTU   --list_file ./lists/val.txt   --checkpoint ./checkpoints/geofusion_epoch_49.pth   --img_scale 0.25   --n_views 5   --conf 0.55   --geo_thresh 1.0   --vote 2 
+ 1022  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/geofusion_epoch_49.pth --img_scale 0.25 --n_views 5 --conf 0.48 --geo_thresh 1.5 --vote 1 --voxel 0.4
+ 1023  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/geofusion_epoch_49.pth --img_scale 0.25 --n_views 5 --conf 0.42 --geo_thresh 2.0 --vote 1 --voxel 0.5
+ 1024  python train_geofusionnet.py  --data_path ./data/DTU   --train_list ./lists/train.txt   --val_list ./lists/val.txt   --batch_size 1   --accum_steps 4   --img_scale 0.5   --step_size 10   --epochs 50   --lr 5e-5
+ 1025  cd Research_Gobika/GeoFusion
+ 1026  conda activate geofusion
+ 1027  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --resume ./checkpoints/latest.pth
+ 1028  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --resume ./checkpoints/geofusion_epoch_18.pth 
+ 1029  cd Research_Gobika/GeoFusion
+ 1030  conda activate geofusion
+ 1031  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --resume ./checkpoints/geofusion_epoch_29.pth 
+ 1032  cd Research_Gobika/GeoFusion
+ 1033  conda activate geofusion
+ 1034  ls -ltr checkpoints | tail
+ 1035  cd Research_Gobika/GeoFusion
+ 1036  conda activate geofusion
+ 1037  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/geofusion_epoch_48.pth --img_scale 0.5 --n_views 5 --conf 0.42 --geo_thresh 2.0 --vote 1 --voxel 0.5
+ 1038  cd Research_Gobika/GeoFusion
+ 1039  conda activate geofusion
+ 1040  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/geofusion_epoch_48.pth --img_scale 0.5 --n_views 5 --conf 0.55 --geo_thresh 1.5 --vote 2 --voxel 0.5
+ 1041  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/geofusion_epoch_48.pth --img_scale 0.5 --n_views 5 --conf 0.50 --geo_thresh 1.5 --vote 1 --voxel 0.5
+ 1042  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/geofusion_epoch_48.pth --img_scale 0.5 --n_views 5 --conf 0.55 --geo_thresh 1.5 --vote 2 --voxel 0.5
+ 1043  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 2>&1 | tee train_run.log
+ 1044  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5
+ 1045  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 2>&1 | tee train_run.log
+ 1046  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 
+ 1047  cd Research_Gobika/GeoFusion
+ 1048  conda activate geofusion
+ 1049  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 
+ 1050  cd Research_Gobika/GeoFusion
+ 1051  conda activate geofusion
+ 1052  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 -- resume checkpoints/geofusion_epoch_23.pth 
+ 1053  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 --resume checkpoints/geofusion_epoch_23.pth
+ 1054  cd Research_Gobika/GeoFusion
+ 1055  conda activate geofusion
+ 1056  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 -- resume checkpoints/geofusion_epoch_27.pth 
+ 1057  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 --resume checkpoints/geofusion_epoch_27.pth 
+ 1058  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 --resume checkpoints/geofusion_epoch_26.pth 
+ 1059  cd Research_Gobika/GeoFusion
+ 1060  conda activate geofusion
+ 1061  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 --resume checkpoints/geofusion_epoch_27.pth 
+ 1062  cd Research_Gobika/GeoFusion
+ 1063  conda activate geofusion
+ 1064  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 --resume checkpoints/geofusion_epoch_39.pth 
+ 1065  export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+ 1066  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.4 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 --resume checkpoints/geofusion_epoch_39.pth
+ 1067  cd Research_Gobika/GeoFusion
+ 1068  conda activate geofusion
+ 1069  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/geofusion_epoch_48.pth --img_scale 0.5 --n_views 5 --conf 0.55 --geo_thresh 1.5 --vote 2 python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 0.5 --n_views 5 --conf 0.55 --geo_thresh 1.5 --vote 2 \
+ 1070  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 0.5 --n_views 5 --conf 0.55 --geo_thresh 1.5 --vote 2 
+ 1071  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 0.5 --n_views 5 --conf 0.35 --geo_thresh 3.0 --vote 1 --voxel 0.3
+ 1072  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 0.5 --n_views 5 --conf 0.35 --geo_thresh 3.0 --vote 1 --voxel 0.3
+ 1073  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 0.5 --n_views 5 --conf 0.25 --geo_thresh 4.0 --vote 1 --voxel 0.2
+ 1074  cd Research_Gobika/GeoFusion
+ 1075  conda activate geofusion
+ 1076  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --conf 0.3 --geo_thresh 3.0 --vote 1
+ 1077  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --conf 0.3 --geo_thresh 3.0 --vote 1
+ 1078  cd Research_Gobika/GeoFusion
+ 1079  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.2 --voxel 0.3
+ 1080  conda activate geofusion
+ 1081  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.2 --voxel 0.3
+ 1082  cd Research_Gobika/GeoFusion
+ 1083  conda activate geofusion
+ 1084  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.5 --geo_thresh 1.5 --vote 2 --voxel 0.2
+ 1085  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.5 --geo_thresh 1.5 --vote 2
+ 1086  vi test_geofusionnet_fusion.py 
+ 1087  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.5 --geo_thresh 1.5 --vote 2
+ 1088  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.3 --geo_thresh 3.0 --vote 1
+ 1089  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.3 --geo_thresh 3.0 --vote 1python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.4 --geo_thresh 0.02 --vote 2 \
+ 1090  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.4 --geo_thresh 0.02 --vote 2 --voxel 0.2
+ 1091  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.4 --vote 2 --voxel 0.2
+ 1092  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.3 --voxel 0.2
+ 1093  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.3
+ 1094  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.4 --vote 1 --voxel 0.2
+ 1095  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.3 --voxel 0.3
+ 1096  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.05 --voxel 0.3
+ 1097  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.2 --voxel 0.3
+ 1098  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.3 --voxel 0.3
+ 1099  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.2 --voxel 0.3
+ 1100  cd Research_Gobika/GeoFusion
+ 1101  conda activate geofusion
+ 1102  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --img_scale 1.0 --conf 0.2 --voxel 0.3
+ 1103  python test_geofusionnet_fusion.py   --data_path ./data/DTU   --list_file ./lists/val.txt   --checkpoint ./checkpoints/best_model.pth   --img_scale 1.0   --conf 0.2
+ 1104  python visualize_results.py
+ 1105  pip install open3d
+ 1106  python visualize_ply.py outputs/baseline/scan9_train.ply
+ 1107  echo $DISPLAY
+ 1108  python visualize_ply.py outputs/baseline/scan9_train.ply
+ 1109  sudo apt update
+ 1110  python visualize_ply.py outputs/baseline/scan9_train.ply
+ 1111  python render_ply_to_image.py outputs/baseline/scan9_train.ply
+ 1112  cd Research_Gobika/GeoFusion
+ 1113  conda activate geofusion
+ 1114  python compare_input_output.py ./data/DTU/Rectified/scan9_train/rect_001_0_r5000.png outputs/baseline/scan9_train_render.png
+ 1115  cd Research_Gobika/GeoFusion
+ 1116  conda activate geofusion
+ 1117  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --gt_path ./data/DTU/Points/stl --voxel 0.01
+ 1118  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --conf 0.05 --voxel 0.01
+ 1119  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --conf 0.05
+ 1120  ls ./data/DTU/Rectified/scan9_train | head
+ 1121  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth
+ 1122  export PYTHONUTF8=1
+ 1123  find . -name "*.pyc" -delete
+ 1124  find . -name "__pycache__" -type d -exec rm -r {} +
+ 1125  grep -rIl $'\x96' .
+ 1126  iconv -f latin1 -t utf-8 test_geofusionnet_fusion.py -o fixed.py
+ 1127  mv fixed.py test_geofusionnet_fusion.py
+ 1128  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth
+ 1129  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --voxel 0.01
+ 1130  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --voxel 0.1
+ 1131  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --voxel 1.0
+ 1132  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --voxel 1.0 --conf 0.3 --min_support 2
+ 1133  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --voxel 1.0 --conf 0.3 --min_support 2 --vistol 1.0
+ 1134  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --voxel 1.0 --conf 0.3 --min_support 2 --vis_tol 1.0
+ 1135  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --conf 0.3 --min_support 2 --vis_tol 1.0 --voxel 0.01
+ 1136  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --conf 0.3 --photo_thresh 0.2 --min_support 2 --vis_tol 1.0 --voxel 0.01
+ 1137  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --conf 0.3 --photo_thres 0.2 --min_support 2 --vis_tol 1.0 --voxel 0.01
+ 1138  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --conf 0.3 --photo_thresh 0.2 --min_support 2 --vis_tol 1.0 --voxel 0.01
+ 1139  python render_ply_to_image.py 
+ 1140  history
+ 1141  python render_ply_to_image.py outputs/baseline/scan9_train.ply 
+ 1142  python compare_input_output.py ./data/DTU/Rectified/scan9_train/rect_001_0_r5000.png outputs/baseline/scan9_train_render.png
+ 1143  print("min:", pts.min(axis=0))
+ 1144  print("max:", pts.max(axis=0))
+ 1145  print("mean:", pts.mean(axis=0))
+ 1146  cd Research_Gobika/GeoFusion
+ 1147  conda activate geofusion
+ 1148  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.4 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 
+ 1149  vi datasets/dtu.py 
+ 1150  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.4 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 
+ 1151  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.4 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 --resume checkpoints/geofusion_epoch_2.pth >> train_run.log
+ 1152  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.4 --step_size 10 --epochs 50 --lr 5e-5 --n_views 5 --resume checkpoints/geofusion_epoch_2.pth
+ 1153  cd Research_Gobika/GeoFusion
+ 1154  conda activate geofusion
+ 1155  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --conf 0.3 --photo_thresh 0.2 --min_support 2 --vis_tol 1.0 --voxel 0.01
+ 1156  python render_ply_to_image.py outputs/baseline/scan9_train.ply 
+ 1157  python render_ply_to_image.py outputs/final/scan9_train.ply 
+ 1158  python compare_input_output.py ./data/DTU/Rectified/scan9_train/rect_001_0_r5000.png outputs/final/scan9_train_render.png
+ 1159  python train_geofusionnet_2.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.4 --lr 0.0005 --step_size 20 --epochs 50 --n_views 5
+ 1160  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.4 --lr 0.0005 --step_size 20 --epochs 50 --n_views 5
+ 1161  nvidia-smi
+ 1162  # Delete the old checkpoints and logs to force a clean run from Epoch 0
+ 1163  rm -rf checkpoints/*
+ 1164  rm -f train_run.log
+ 1165  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.4 --lr 0.0005 --step_size 20 --epochs 50 --n_views 5
+ 1166  vi datasets/dtu.py 
+ 1167  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.4 --lr 0.0005 --step_size 20 --epochs 50 --n_views 5
+ 1168  cd Research_Gobika/GeoFusion
+ 1169  conda activate geofusion
+ 1170  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.4 --lr 0.0005 --step_size 20 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_18.pth 
+ 1171  cd Research_Gobika/GeoFusion
+ 1172  conda activate geofusion
+ 1173  python test_geofusionnet_fusion.py --data_path ./data/DTU --list_file ./lists/val.txt --checkpoint ./checkpoints/best_model.pth --conf 0.3 --photo_thresh 0.2 --min_support 2 --vis_tol 1.0 --voxel 0.01
+ 1174  cd Research_Gobika/GeoFusion
+ 1175  conda activate geofusion
+ 1176  git status
+ 1177  git add .
+ 1178  git commit -m "Updated latest changes"
+ 1179  git push
+ 1180  git push -u origin main
+ 1181  cd Research_Gobika/GeoFusion
+ 1182  conda activate geofusion
+ 1183  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5
+ 1184  grep -n "BiDirectionalTransformerFusion" models/encoder.py
+ 1185  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5
+ 1186  exit
+ 1187  cd Research_Gobika/GeoFusion
+ 1188  conda activate geofusion
+ 1189  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5
+ 1190  vi train_geofusionnet
+ 1191  vi train_geofusionnet.py 
+ 1192  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5
+ 1193  export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+ 1194  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5
+ 1195  vi train_geofusionnet.py 
+ 1196  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5
+ 1197  cd Research_Gobika/GeoFusion
+ 1198  conda activate geofusion
+ 1199  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5
+ 1200  cd Research_Gobika/GeoFusion
+ 1201  conda activate geofusion
+ 1202  grep -rn "depth_values" .
+ 1203  grep -rn "geo_priors" models/
+ 1204  grep -n "geo_priors" models/network.py
+ 1205  sed -n '220,320p' models/network.py
+ 1206  conda activate geofusion
+ 1207  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5
+ 1208  cd Research_Gobika/GeoFusion
+ 1209  conda activate geofusion
+ 1210  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5
+ 1211  grep -n "v = proj" models/losses.py
+ 1212  find . -name "__pycache__" -type d -exec rm -rf {} +
+ 1213  find . -name "*.pyc" -delete
+ 1214  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5
+ 1215  cd Research_Gobika/GeoFusion
+ 1216  conda activate geofusion
+ 1217  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5
+ 1218  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_0.pth 
+ 1219  cd Research_Gobika/GeoFusion
+ 1220  conda activate geofusion
+ 1221  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/~train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_3.pth 
+ 1222  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_3.pth 
+ 1223  cd Research_Gobika/GeoFusion
+ 1224  conda activate geofusion
+ 1225  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_6.pth 
+ 1226  cd Research_Gobika/GeoFusion
+ 1227  conda activate geofusion
+ 1228  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_6.pth 
+ 1229  cd Research_Gobika/GeoFusion
+ 1230  conda activate geofusion
+ 1231  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1232  cd Research_Gobika/GeoFusion
+ 1233  conda activate geofusion
+ 1234  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1235  vi train_geofusionnet.py 
+ 1236  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1237  vi train_geofusionnet.py 
+ 1238  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1239  cd Research_Gobika/GeoFusion
+ 1240  conda activate geofusion
+ 1241  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1242  vi train_geofusionnet.py 
+ 1243  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1244  vi datasets/dtu.py 
+ 1245  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1246  cd Research_Gobika/GeoFusion
+ 1247  conda activate geofusion
+ 1248  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1249  vi train_geofusionnet.py
+ 1250  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1251  vi train_geofusionnet.py
+ 1252  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1253  vi train_geofusionnet.py
+ 1254  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1255  vi train_geofusionnet.py
+ 1256  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1257  vi train_geofusionnet.py
+ 1258  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1259  vi train_geofusionnet.py
+ 1260  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1261  vi train_geofusionnet.py
+ 1262  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1263  vi train_geofusionnet.py
+ 1264  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1265  vi train_geofusionnet.py
+ 1266  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1267  vi train_geofusionnet.py
+ 1268  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1269  vi train_geofusionnet.py
+ 1270  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1271  vi train_geofusionnet.py
+ 1272  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1273  vi train_geofusionnet.py
+ 1274  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1275  vi train_geofusionnet.py
+ 1276  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1277  cd Research_Gobika/GeoFusion
+ 1278  conda activate geofusion
+ 1279  python train_geofusionnet.py --data_path ./data/DTU --train_list ./lists/train.txt --val_list ./lists/val.txt --batch_size 1 --accum_steps 4 --img_scale 0.5 --lr 0.0001 --step_size 10 --epochs 50 --n_views 5 --resume checkpoints/geofusion_epoch_9.pth 
+ 1280  cd Research_Gobika/cl_mvsnet_eval/
+ 1281  conda activate clmvs_eval
+ 1282  pip install pytorch torchvision torchaudio pytorch-cuda=11.8 -c pytorch -c nvidia -y
+ 1283  pip install pytorch torchvision torchaudio pytorch-cuda=11.8 -c pytorch -c nvidia 
+ 1284  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+ 1285  pip install scipy tqdm plyfile opencv-python tensorboard
+ 1286  export TORCH_CUDNN_BENCHMARK=1
+ 1287  python main.py   --test   --dataset_name "general_eval"   --datapath "/absolute/path/to/your/dtu_dataset"   --img_size 480 640   --nviews 5   --numdepth 128   --num_worker 4   --resume "./pretrained_model/model.ckpt"   --testlist "./lists/dtu/test.txt"
+ 1288  pip install progressbar
+ 1289  python main.py   --test   --dataset_name "general_eval"   --datapath "/absolute/path/to/your/dtu_dataset"   --img_size 480 640   --nviews 5   --numdepth 128   --num_worker 4   --resume "./pretrained_model/model.ckpt"   --testlist "./lists/dtu/test.txt"
+ 1290  pip install tensorboardX
+ 1291  python main.py   --test   --dataset_name "general_eval"   --datapath "/absolute/path/to/your/dtu_dataset"   --img_size 480 640   --nviews 5   --numdepth 128   --num_worker 4   --resume "./pretrained_model/model.ckpt"   --testlist "./lists/dtu/test.txt"
+ 1292  Conversation with Gemini
+ 1293  I dont have test.py, then how it can be changed
+ 1294  Since the search results confirm that test.py is not physically sitting in your directory, it means the CL-MVSNet codebase relies on a script named main.py or train.py to handle testing flags.
+ 1295  Because we cannot execute the Linux shell file (dtu_test.sh) directly on Windows, we need to inspect the contents of that file to see what Python command it executes behind the scenes.
+ 1296  Follow these instructions to find and convert your execution path:
+ 1297  Step 1: Open dtu_test.sh in Notepad
+ 1298  Navigate to the scripts/ folder using Windows File Explorer (C:\Research\GeoFusion\CL_MVSNet\scripts\).
+ 1299  Right-click on dtu_test.sh, select Open With, and choose Notepad.
+ 1300  Step 2: Extract and Replace the Target Script
+ 1301  Inside that Notepad window, you will see a text string starting with python. It will look similar to one of these two configurations:
+ 1302  If it says python main.py ...
+ 1303  If it says python train.py ...
+ 1304  The command string will continue with arguments like --mode test or --mode eval.
+ 1305  Step 3: Execute the Extracted Path Natively on Windows
+ 1306  Once you see the exact file name (main.py or train.py) being used inside that shell file, copy the rest of the arguments and format them for your Windows Anaconda Prompt.
+ 1307  Swap out the script target and run the appropriate line below:
+ 1308  If the shell file references main.py:
+ 1309  Bash
+ 1310  python main.py --mode test --dataset_name dtu_video --datapath "C:\MVS_Data\dtu_testing" --testlist ".\lists\dtu\test.txt" --loadckpt ".\pretrained_model\model.ckpt" --outdir ".\outputs"
+ 1311  If the shell file references train.py:
+ 1312  Bash
+ 1313  python train.py --mode test --dataset_name dtu_video --datapath "C:\MVS_Data\dtu_testing" --testlist ".\lists\dtu\test.txt" --loadckpt ".\pretrained_model\model.ckpt" --outdir ".\outputs"
+ 1314  What is the exact name of the Python file written inside your dtu_test.sh text line?
+ 1315  #!/usr/bin/env bash
+ 1316  source /mnt/data/xkq/anaconda3/etc/profile.d/conda.sh
+ 1317  conda activate mvs
+ 1318  CUDA_VISIBLE_DEVICES=0 python main.py \
+ 1319  Perfect! This gives us the exact blueprint we need. The file is indeed named main.py.
+ 1320  We can discard the Linux-specific parts (like CUDA_VISIBLE_DEVICES and the shell header) and translate this script directly into a native Windows command.
+ 1321  Here is the exact command you need to copy and paste into your active Anaconda Prompt inside c:\Research\GeoFusion\CL_MVSNet>:
+ 1322  Bash
+ 1323  python main.py --test --dataset_name "general_eval" --datapath "C:\MVS_Data\dtu_testing" --img_size 1184 1600 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1324  ⚠️ Crucial Double-Checks Before You Press Enter:
+ 1325  Verify test.txt location: In the script you provided, the authors point to --testlist datasets/lists/dtu/test.txt. Make sure your test.txt file is saved inside c:\Research\GeoFusion\CL_MVSNet\datasets\lists\dtu\test.txt. If your repository folder structure doesn't have a datasets folder and just has a lists folder, change that part of the command to: .\lists\dtu\test.txt.
+ 1326  Verify Checkpoint flag: The script uses --resume instead of --loadckpt. Ensure your model file (model.ckpt) is sitting inside your pretrained_model folder.
+ 1327  Confirm Dataset Name: Keep --dataset_name "general_eval" exactly as it is written in your bash script.
+ 1328  Go ahead and run it!
+ 1329  Once you hit enter, PyTorch will load the model weights, initialize your GPU, and begin running inference on the 22 scans listed in your text file. Let me know what happens!
+ 1330  (clmvs) c:\Research\GeoFusion\CL_MVSNet>python main.py --test --dataset_name "general_eval" --datapath "C:\MVS_Data\dtu_testing" --img_size 1184 1600 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1331  Traceback (most recent call last):
+ 1332    File "main.py", line 2, in <module>
+ 1333      from model import Model
+ 1334    File "c:\Research\GeoFusion\CL_MVSNet\model.py", line 3, in <module>
+ 1335      import progressbar
+ 1336  ModuleNotFoundError: No module named 'progressbar'
+ 1337  This is a quick and easy fix! The error tells us that the Python environment is missing a small utility library called progressbar which the script uses to show a loading bar in your terminal while it processes the images.
+ 1338  The Fix
+ 1339  You just need to install this library into your active clmvs environment. Run this command in your Anaconda Prompt:
+ 1340  Bash
+ 1341  pip install progressbar2
+ 1342  (Note: In modern Python environments, progressbar2 provides the import progressbar module that this script is looking for).
+ 1343  Run the script again
+ 1344  Once that installation finishes, clear the error by running your test command again:
+ 1345  Bash
+ 1346  python main.py --test --dataset_name "general_eval" --datapath "C:\MVS_Data\dtu_testing" --img_size 1184 1600 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1347  If it hits another ModuleNotFoundError for a different package right after this, it just means there are a couple more unlisted dependencies. Paste it here and we'll knock them out!
+ 1348  lists\\dtu\\test.txt', thres_view=3, trainlist='datasets/lists/dtu/train.txt', val=False, w_icc=0.01, w_scc=0.01, warmup=0.33, wd=0.0, wrecon=8.0)
+ 1349  Traceback (most recent call last):
+ 1350    File "main.py", line 76, in <module>
+ 1351      model.main()
+ 1352    File "c:\Research\GeoFusion\CL_MVSNet\model.py", line 60, in main
+ 1353      self.test()
+ 1354    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\autograd\grad_mode.py", line 28, in decorate_context
+ 1355      return func(*args, **kwargs)
+ 1356    File "c:\Research\GeoFusion\CL_MVSNet\model.py", line 230, in test
+ 1357      TestImgLoader, _ = get_loader(self.args, [scene], "test")
+ 1358    File "c:\Research\GeoFusion\CL_MVSNet\datasets\__init__.py", line 14, in get_loader
+ 1359      dataset = EvalDataset(args, listfile, mode)
+ 1360    File "c:\Research\GeoFusion\CL_MVSNet\datasets\general_eval.py", line 28, in __init__
+ 1361      self.metas = self.build_list()
+ 1362    File "c:\Research\GeoFusion\CL_MVSNet\datasets\general_eval.py", line 47, in build_list
+ 1363      with open(os.path.join(self.data_path, pair_file)) as f:
+ 1364  FileNotFoundError: [Errno 2] No such file or directory: 'C:\\MVS_Data\\dtu_testing\\scan1/pair.txt'
+ 1365  The error occurs because the script is looking for a file named pair.txt directly inside each individual scan folder (e.g., C:\MVS_Data\dtu_testing\scan1/pair.txt), but it cannot find it there.
+ 1366  Because we configured the dataset format argument as --dataset_name "general_eval", the script expects every single scan folder to be completely self-contained.
+ 1367  The Fix
+ 1368  You need to place a copy of the pair.txt file inside each of your 22 testing scan folders.
+ 1369  1. Where to get the pair.txt file
+ 1370  You can find the official, pre-formatted pair.txt file inside your CL_MVSNet code repository directory. Look under this folder path:
+ 1371  Plaintext
+ 1372  c:\Research\GeoFusion\CL_MVSNet\datasets\lists\dtu\pair.txt
+ 1373  (If it isn't there, look inside c:\Research\GeoFusion\CL_MVSNet\lists\dtu\)
+ 1374  2. Where to copy it
+ 1375  Copy that pair.txt file and paste it directly into all 22 of your scan folders inside your dataset directory.
+ 1376  Your folder contents should look exactly like this:
+ 1377  C:\MVS_Data\dtu_testing\scan1\pair.txt
+ 1378  C:\MVS_Data\dtu_testing\scan4\pair.txt
+ 1379  C:\MVS_Data\dtu_testing\scan9\pair.txt
+ 1380  ... (and so on, for all 22 test scans).
+ 1381  Step 3: Run the command again
+ 1382  Once the pair.txt file is placed inside your scan1 folder, the script will be able to read the view selection parameters successfully. Run the test command again:
+ 1383  Bash
+ 1384  python main.py --test --dataset_name "general_eval" --datapath "C:\MVS_Data\dtu_testing" --img_size 1184 1600 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1385  FileNotFoundError: [Errno 2] No such file or directory: 'C:\\MVS_Data\\dtu_testing\\scan1/pair.txt'
+ 1386  Based on your new screenshot (image_64d524.png), your pair.txt, cams, and images are sitting perfectly inside:
+ 1387  C:\Research\GeoFusion\CL_MVSNet\data\dtu\scan4
+ 1388  However, looking closely at your error terminal, your python command is pointing to a completely different folder path:
+ 1389  --datapath "C:\MVS_Data\dtu_testing"
+ 1390  Because the code looks inside your --datapath for the scans, it is searching C:\MVS_Data\dtu_testing\scan1/pair.txt and crashing because that directory doesn't exist or is empty.
+ 1391  The Fix
+ 1392  You do not need to move or re-download anything. You just need to change the --datapath argument in your execution command so it points directly to where your actual structured data lives.
+ 1393  Run this updated command in your Anaconda Prompt:
+ 1394  Bash
+ 1395  python main.py --test --dataset_name "general_eval" --datapath "C:\Research\GeoFusion\CL_MVSNet\data\dtu" --img_size 1184 1600 --resume ".\pretrained_model/model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1396  🔍 One quick check before hitting enter:
+ 1397  Make sure that your test.txt file list contains the scan prefixes exactly as they appear in your data folder.
+ 1398  If your folder contains scan1, scan4, etc., keep your test.txt lines as scan1, scan4.
+ 1399  If your folder contains just the raw digits 1, 4, etc., update your test.txt lines to just be numbers.
+ 1400  Give this updated path command a shot!
+ 1401   c:\Research\GeoFusion\CL_MVSNet>python main.py --test --dataset_name "general_eval" --datapath "C:\Research\GeoFusion\CL_MVSNet\data\dtu" --img_size 1184 1600 --resume ".\pretrained_model/model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1402  Not using distributed mode
+ 1403  Namespace(base_channels=8, batch_size=1, conf=0.8, datapath='C:\\Research\\GeoFusion\\CL_MVSNet\\data\\dtu', dataset_name='general_eval', depth_thres=0.001, dist_url='env://', distributed=False, dlossw=[0.5, 1.0, 2.0], epochs=16, eval_freq=1, filter_method='pcd', group=8, img_dist_thres=0.75, img_size=[1184, 1600], interval_scale=1.06, inverse_depth=False, local_rank=0, log_dir='./log', lr=0.0005, lr_decay=0.5, mask_conf=0.95, max_w_icc=0.32, milestones=[10, 12, 14], no_cuda=False, num_stage=3, num_worker=4, numdepth=192, nviews=5, outdir='./outputs', p_icc=0.1, resume='.\\pretrained_model/model.ckpt', sample1={'num_hypotheses': 48, 'interval_ratio': 4}, sample2={'num_hypotheses': 32, 'interval_ratio': 2}, sample3={'num_hypotheses': 8, 'interval_ratio': 1}, scheduler='steplr', start_epoch=0, summary_freq=50, sync_bn=False, test=True, testlist='.\\lists\\dtu\\test.txt', thres_view=3, trainlist='datasets/lists/dtu/train.txt', val=False, w_icc=0.01, w_scc=0.01, warmup=0.33, wd=0.0, wrecon=8.0)
+ 1404  dataset test metas: 49 interval_scale:{'scan1': 1.06}
+ 1405  Traceback (most recent call last):
+ 1406    File "main.py", line 76, in <module>
+ 1407      model.main()
+ 1408    File "c:\Research\GeoFusion\CL_MVSNet\model.py", line 60, in main
+ 1409      self.test()
+ 1410    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\autograd\grad_mode.py", line 28, in decorate_context
+ 1411      return func(*args, **kwargs)
+ 1412    File "c:\Research\GeoFusion\CL_MVSNet\model.py", line 235, in test
+ 1413      outputs = self.network(data_cuda,"test")
+ 1414    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\nn\modules\module.py", line 1102, in _call_impl
+ 1415      return forward_call(*input, **kwargs)
+ 1416    File "c:\Research\GeoFusion\CL_MVSNet\networks\clmvsnet.py", line 307, in forward
+ 1417      output1 = self.model(data)
+ 1418    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\nn\modules\module.py", line 1102, in _call_impl
+ 1419      return forward_call(*input, **kwargs)
+ 1420    File "c:\Research\GeoFusion\CL_MVSNet\networks\clmvsnet.py", line 277, in forward
+ 1421      features.append(self.feature(img))
+ 1422    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\nn\modules\module.py", line 1102, in _call_impl
+ 1423      return forward_call(*input, **kwargs)
+ 1424    File "c:\Research\GeoFusion\CL_MVSNet\networks\clmvsnet.py", line 53, in forward
+ 1425      conv0 = self.conv0(x)
+ 1426    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\nn\modules\module.py", line 1102, in _call_impl
+ 1427      return forward_call(*input, **kwargs)
+ 1428    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\nn\modules\container.py", line 141, in forward
+ 1429      input = module(input)
+ 1430    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\nn\modules\module.py", line 1102, in _call_impl
+ 1431      return forward_call(*input, **kwargs)
+ 1432    File "c:\Research\GeoFusion\CL_MVSNet\networks\module.py", line 57, in forward
+ 1433      x = self.conv(x)
+ 1434    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\nn\modules\module.py", line 1102, in _call_impl
+ 1435      return forward_call(*input, **kwargs)
+ 1436    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\nn\modules\conv.py", line 446, in forward
+ 1437      return self._conv_forward(input, self.weight, self.bias)
+ 1438    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\nn\modules\conv.py", line 443, in _conv_forward
+ 1439      self.padding, self.dilation, self.groups)
+ 1440  RuntimeError: cuDNN error: CUDNN_STATUS_INTERNAL_ERROR
+ 1441  You can try to repro this exception using the following code snippet. If that doesn't trigger the error, please include your original repro script when reporting this issue.
+ 1442  import torch
+ 1443  torch.backends.cuda.matmul.allow_tf32 = True
+ 1444  torch.backends.cudnn.benchmark = True
+ 1445  torch.backends.cudnn.deterministic = False
+ 1446  torch.backends.cudnn.allow_tf32 = True
+ 1447  data = torch.randn([1, 3, 1184, 1600], dtype=torch.float, device='cuda', requires_grad=True)
+ 1448  net = torch.nn.Conv2d(3, 8, kernel_size=[3, 3], padding=[1, 1], stride=[1, 1], dilation=[1, 1], groups=1)
+ 1449  net = net.cuda().float()
+ 1450  out = net(data)
+ 1451  out.backward(torch.randn_like(out))
+ 1452  torch.cuda.synchronize() ConvolutionParams
+ 1453  input: TensorDescriptor 000002400472FD20
+ 1454  output: TensorDescriptor 000002400472E7B0
+ 1455  weight: FilterDescriptor 0000023FD18054C0
+ 1456  Pointer addresses:
+ 1457  The data loading pipeline is working. The script successfully read your paths and initialized scan1.
+ 1458  The crash you encountered—RuntimeError: cuDNN error: CUDNN_STATUS_INTERNAL_ERROR—is a very common hardware/memory handshake issue on Windows. It happens because the script is trying to pass full-resolution, high-definition DTU images (1184 x 1600) into your graphics card all at once, causing your GPU's VRAM or cuDNN allocator to immediately fail on the very first convolutional layer (conv0).
+ 1459  Method 1: Clear the cuDNN Allocator Memory Cache (Quickest Fix)
+ 1460  Sometimes Windows holds onto dead memory allocations. Often, forcing PyTorch to bypass cuDNN's benchmarking allocator completely bypasses this driver bug.
+ 1461  Before pasting your command, run this line in your Anaconda prompt to set an environment variable, then run your execution block right after it:
+ 1462  Bash
+ 1463  set TORCH_CUDNN_V8_API_DISABLED=1
+ 1464  Now retry your script:
+ 1465  Bash
+ 1466  python main.py --test --dataset_name "general_eval" --datapath "C:\Research\GeoFusion\CL_MVSNet\data\dtu" --img_size 1184 1600 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1467  Method 2: Scale Down the Processing Resolution (If VRAM Is Low)
+ 1468  If Method 1 still crashes, it means your graphics card does not have enough physical VRAM to handle the massive cost of a Multi-View Stereo cost volume at a pure 1184x1600 scale.
+ 1469  To solve this, scale down the inference processing size using the --img_size argument. MVSNet variants scale smoothly if you keep the values divisible by 32. Let's step it down to a lighter resolution:
+ 1470  Bash
+ 1471  python main.py --test --dataset_name "general_eval" --datapath "C:\Research\GeoFusion\CL_MVSNet\data\dtu" --img_size 576 768 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1472  Try Method 1 first to see if it allows your GPU to breathe. If it still acts up, switch to Method 2! Let me know which one works.
+ 1473  RuntimeError: cuDNN error: CUDNN_STATUS_INTERNAL_ERROR
+ 1474  You can try to repro this exception using the following code snippet. If that doesn't trigger the error, please include your original repro script when reporting this issue.
+ 1475  import torch
+ 1476  torch.backends.cuda.matmul.allow_tf32 = True
+ 1477  torch.backends.cudnn.benchmark = True
+ 1478  torch.backends.cudnn.deterministic = False
+ 1479  torch.backends.cudnn.allow_tf32 = True
+ 1480  data = torch.randn([1, 3, 1184, 1600], dtype=torch.float, device='cuda', requires_grad=True)
+ 1481  net = torch.nn.Conv2d(3, 8, kernel_size=[3, 3], padding=[1, 1], stride=[1, 1], dilation=[1, 1], groups=1)
+ 1482  net = net.cuda().float()
+ 1483  out = net(data)
+ 1484  out.backward(torch.randn_like(out))
+ 1485  torch.cuda.synchronize()
+ 1486  ConvolutionParams
+ 1487      data_type = CUDNN_DATA_FLOAT
+ 1488      padding = [1, 1, 0]
+ 1489      stride = [1, 1, 0]
+ 1490      dilation = [1, 1, 0]
+ 1491      groups = 1
+ 1492      deterministic = false
+ 1493      allow_tf32 = true
+ 1494  input: TensorDescriptor 0000023D0B5034C0
+ 1495      type = CUDNN_DATA_FLOAT
+ 1496      nbDims = 4
+ 1497      dimA = 1, 3, 1184, 1600,
+ 1498      strideA = 5683200, 1894400, 1600, 1,
+ 1499  output: TensorDescriptor 0000023D0B5041
+ 1500  The CUDNN_STATUS_INTERNAL_ERROR continuing to appear right at the first convolution layer confirms that your graphics card is hitting an allocation wall. Running a Multi-View Stereo network with 3D cost volumes at full resolution (1184×1600) is computationally heavy and easily triggers memory fragmentation or out-of-memory states on standard desktop GPUs.
+ 1501  We need to apply a few PyTorch configuration overrides directly in your terminal to force your GPU drivers to behave, or scale down the input resolution slightly.
+ 1502  Try these steps in order:
+ 1503  Step 1: Disable cuDNN Benchmarking (Most common fix for this specific error)
+ 1504  When torch.backends.cudnn.benchmark = True is active, cuDNN runs an internal test to find the fastest algorithm for your hardware. On Windows, this profiling process frequently triggers an immediate crash at the very first layer.
+ 1505  Disable it directly in your environment before launching Python. Paste these two configuration commands into your Anaconda prompt, and then try running your script again:
+ 1506  Bash
+ 1507  set TORCH_CUDNN_V8_API_DISABLED=1
+ 1508  set TORCH_backends_cudnn_benchmark=0
+ 1509  Now, re-run your main command:
+ 1510  Bash
+ 1511  python main.py --test --dataset_name "general_eval" --datapath "C:\Research\GeoFusion\CL_MVSNet\data\dtu" --img_size 1184 1600 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1512  Step 2: Downscale the Input Resolution (If Step 1 fails)
+ 1513  If disabling the benchmark doesn't work, your GPU simply doesn't have enough physical VRAM to allocate the massive 3D cost volumes required for 1184×1600 processing.
+ 1514  To bypass this hardware limitation, scale down the evaluation processing resolution using the --img_size argument. MVSNet variants scale effectively if you keep dimensions divisible by 32.
+ 1515  Let's drop the scale down to a more manageable resolution (576×768):
+ 1516  Bash
+ 1517  python main.py --test --dataset_name "general_eval" --datapath "C:\Research\GeoFusion\CL_MVSNet\data\dtu" --img_size 576 768 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1518  Did Step 1 clear the driver hook error, or did dropping the resolution in Step 2 get your progress bar moving?
+ 1519  Same issue
+ 1520  Since the exact same CUDNN_STATUS_INTERNAL_ERROR occurred even after reducing the image dimensions to 576 768, your hardware/software stack is dealing with a driver-level incompatibility rather than simple VRAM starvation.
+ 1521  On Windows machines running specific NVIDIA GeForce/RTX cards combined with older versions of PyTorch and cuDNN (which the clmvs environment uses), the underlying cuDNN convolution optimization engine frequently crashes during its workspace calculation routine.
+ 1522  We can completely sidestep this driver bug by forcing PyTorch to bypass cuDNN for calculations and drop down to native CUDA convolution engines.
+ 1523  Follow these steps directly inside your active Anaconda Prompt:
+ 1524  Step 1: Force Disable cuDNN for this Session
+ 1525  Run this configuration command in your command window. This tells PyTorch: "Do not use the cuDNN library for convolutions; use native CUDA operations instead."
+ 1526  Bash
+ 1527  set TORCH_CUDNN_ENABLED=0
+ 1528  Step 2: Clear the PyTorch Memory Allocator Cache
+ 1529  To ensure no leftover fragmented allocations are confusing your GPU driver, set this threshold manager string:
+ 1530  Bash
+ 1531  set PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:128
+ 1532  Step 3: Run the Low-Resolution Command First
+ 1533  To guarantee that the model boots up successfully without immediately hitting a separate out-of-memory error, run the light resolution check first:
+ 1534  Bash
+ 1535  python main.py --test --dataset_name "general_eval" --datapath "C:\Research\GeoFusion\CL_MVSNet\data\dtu" --img_size 576 768 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1536  What to expect:
+ 1537  By setting TORCH_CUDNN_ENABLED=0, PyTorch will bypass the crashing backend logic entirely. The initialization of scan1 will pass, and you should finally see the progress bar index through the 49 views.
+ 1538  Once you verify that this combination starts successfully and processes a few images, you can stop it (Ctrl + C) and scale back up to full resolution (--img_size 1184 1600) to see if your GPU handles the native full-scale allocation!
+ 1539  RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasCreate(handle)`
+ 1540  We have made progress. The cuDNN convolution error is gone, which means bypassing cuDNN worked.
+ 1541  However, we have now hit a deeper, classic Windows-PyTorch environment bug: RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED. This happens because when cuDNN was bypassed, PyTorch attempted to initialize cuBLAS (NVIDIA's basic linear algebra library) to handle the 3D matrix multiplication needed to build the MVS cost volume (torch.matmul on line 154), but your GPU drivers blocked the initialization.
+ 1542  On Windows, this is almost always caused by a hardware/software mismatch where the version of PyTorch installed in your Anaconda environment is trying to call a version of the CUDA driver that doesn't match what is actually installed on your physical machine.
+ 1543  Let's fix this step-by-step.
+ 1544  Step 1: The Quick "Restart" Fix
+ 1545  Sometimes cuBLAS fails to initialize simply because the GPU memory became fragmented from the previous crashes.
+ 1546  Close your current Anaconda Prompt window entirely to clear the GPU cache.
+ 1547  Open a fresh Anaconda Prompt.
+ 1548  Run these commands sequentially:
+ 1549  Bash
+ 1550  conda activate clmvs
+ 1551  cd c:\Research\GeoFusion\CL_MVSNet
+ 1552  python main.py --test --dataset_name "general_eval" --datapath "C:\Research\GeoFusion\CL_MVSNet\data\dtu" --img_size 576 768 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1553  (Notice we are running it clean without setting any TORCH_CUDNN flags this time to see if a fresh terminal clears the block).
+ 1554  Step 2: Check your Hardware vs. Software (If Step 1 fails)
+ 1555  If it still crashes with the same CUBLAS error, we need to see what versions your system is trying to mix together.
+ 1556  Run these two commands in your prompt and paste the output here:
+ 1557  Bash
+ 1558  nvcc --version
+ 1559  (If nvcc says command not found, that's okay, try the next one)
+ 1560  Bash
+ 1561  python -c "import torch; print('PyTorch:', torch.__version__, '| CUDA available:', torch.cuda.is_available(), '| CUDA version:', torch.version.cuda)"
+ 1562  Why does this happen?
+ 1563  Multi-View Stereo networks rely heavily on homography warping (3×3 and 3×4 matrix dot products) to build 3D cost volumes. If PyTorch's internal CUDA binaries don't perfectly align with your desktop's NVIDIA graphics driver, standard code works fine, but the moment a torch.matmul hits the GPU, cuBLAS drops the connection. Try opening a fresh prompt (Step 1) first. If it crashes, paste the printout from Step 2 so we can see exactly which PyTorch/CUDA combination will stabilize your graphics card!
+ 1564  numpy.core._exceptions.MemoryError: Unable to allocate 13.5 MiB for an array with shape (1, 8, 576, 768) and data type float32
+ 1565  Look at that! Your GPU completely bypassed the cuDNN and cuBLAS driver errors. The model successfully initialized, ran the forward pass, and calculated the depth output.
+ 1566  You ran into a numpy.core._exceptions.MemoryError: Unable to allocate 13.5 MiB.
+ 1567  Don't let the tiny "13.5 MiB" number fool you. This isn't a problem with your graphics card anymore—this is your System RAM (your computer's main memory) getting overwhelmed. Because the evaluation script is looping through all 49 images for a scan, it is trying to convert every single PyTorch tensor into a NumPy array and keep them all in your RAM at the same time to save them, causing Windows to run completely out of available memory.
+ 1568  The Fix
+ 1569  We need to tell Windows to allow a larger "Virtual Memory Pagefile" so your system RAM doesn't choke when Python dumps these arrays, or we can force Python to free up its cached memory.
+ 1570  Step 1: Adjust Windows Virtual Memory (The Permanent Fix)
+ 1571  Since you are dealing with a heavy Multi-View Stereo dataset, Windows needs a larger backup cache on your hard drive.
+ 1572  Press the Windows Key, type Advanced system settings, and press Enter.
+ 1573  Under the Advanced tab, click the Settings... button inside the Performance section.
+ 1574  Go to the Advanced tab in the new window and click Change... under the Virtual memory section.
+ 1575  Uncheck "Automatically manage paging file size for all drives".
+ 1576  Select your C: drive, click Custom size, and set:
+ 1577  Initial size (MB): 16000
+ 1578  Maximum size (MB): 32000
+ 1579  Click Set, then click OK, and restart your computer if prompted.
+ 1580  Step 2: Clean the Anaconda Environment Memory Leak
+ 1581  Before launching your test script in your fresh Anaconda prompt, let's inject an environment variable that forces memory allocators to aggressively release memory back to the OS instead of hoarding it:
+ 1582  Bash
+ 1583  set FREE_ARG=1
+ 1584  set PYTHONMALLOC=malloc
+ 1585  Step 3: Run the Script Again
+ 1586  Now, execute your command. It will run right past that line:
+ 1587  Bash
+ 1588  python main.py --test --dataset_name "general_eval" --datapath "C:\Research\GeoFusion\CL_MVSNet\data\dtu" --img_size 576 768 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1589  You are right at the finish line—once this finishes running, it will generate the depth map outputs we need for the MATLAB evaluation!
+ 1590  I have restarted. Give me prompt commands again
+ 1591  Welcome back! Let's get this running on your fresh system.
+ 1592  Open a brand new Anaconda Prompt, copy and paste these commands block-by-block, and press Enter after each one.
+ 1593  1. Navigate to Your Project and Activate the Environment
+ 1594  Bash
+ 1595  conda activate clmvs
+ 1596  cd C:\Research\GeoFusion\CL_MVSNet
+ 1597  2. Set Memory and Hardware Environment Configuration Variables
+ 1598  These commands tell Windows and Python to manage memory aggressively and prevent the driver-level crashing we ran into earlier. Paste them all into the prompt:
+ 1599  Bash
+ 1600  set TORCH_CUDNN_ENABLED=0
+ 1601  set PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:128
+ 1602  set FREE_ARG=1
+ 1603  set PYTHONMALLOC=malloc
+ 1604  3. Run the Evaluation Script
+ 1605  Now that your virtual memory is expanded and the configurations are set, execute the python script using the light resolution to ensure smooth processing:
+ 1606  Bash
+ 1607  python main.py --test --dataset_name "general_eval" --datapath "C:\Research\GeoFusion\CL_MVSNet\data\dtu" --img_size 576 768 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1608  What to Watch For Now:
+ 1609  You should see a terminal printout initializing the settings.
+ 1610  A progress bar or step counter will appear as it loops through the 49 views for scan1, saving the generated depth maps.
+ 1611  Once a scan is complete, it will move seamlessly to the next scan in your test.txt file (like scan4, scan9, etc.).
+ 1612  Let me know if it clears the initialization and begins processing the views!
+ 1613  e3={'num_hypotheses': 8, 'interval_ratio': 1}, scheduler='steplr', start_epoch=0, summary_freq=50, sync_bn=False, test=True, testlist='.\\lists\\dtu\\test.txt', thres_view=3, trainlist='datasets/lists/dtu/train.txt', val=False, w_icc=0.01, w_scc=0.01, warmup=0.33, wd=0.0, wrecon=8.0)
+ 1614  dataset test metas: 49 interval_scale:{'scan1': 1.06}
+ 1615  Traceback (most recent call last):
+ 1616    File "main.py", line 76, in <module>
+ 1617      model.main()
+ 1618    File "c:\Research\GeoFusion\CL_MVSNet\model.py", line 60, in main
+ 1619      self.test()
+ 1620    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\autograd\grad_mode.py", line 28, in decorate_context
+ 1621      return func(*args, **kwargs)
+ 1622    File "c:\Research\GeoFusion\CL_MVSNet\model.py", line 235, in test
+ 1623      outputs = self.network(data_cuda,"test")
+ 1624    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\nn\modules\module.py", line 1102, in _call_impl
+ 1625      return forward_call(*input, **kwargs)
+ 1626    File "c:\Research\GeoFusion\CL_MVSNet\networks\clmvsnet.py", line 307, in forward
+ 1627      output1 = self.model(data)
+ 1628    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\nn\modules\module.py", line 1102, in _call_impl
+ 1629      return forward_call(*input, **kwargs)
+ 1630    File "c:\Research\GeoFusion\CL_MVSNet\networks\clmvsnet.py", line 290, in forward
+ 1631      cost_volume = self.aggregation[stage_idx](features_stage, proj_matrices_stage, depth_hypotheses)
+ 1632    File "C:\Users\Gobika\anaconda3\envs\clmvs\lib\site-packages\torch\nn\modules\module.py", line 1102, in _call_impl
+ 1633      return forward_call(*input, **kwargs)
+ 1634    File "c:\Research\GeoFusion\CL_MVSNet\networks\clmvsnet.py", line 154, in forward
+ 1635      src_proj_new[:, :3, :4] = torch.matmul(src_proj[:, 1, :3, :3], src_proj[:, 0, :3, :4])
+ 1636  RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasCreate(handle)`
+ 1637  We can see from the error log that the code went right back to crashing at the exact same matrix multiplication step (torch.matmul on line 154) with CUBLAS_STATUS_NOT_INITIALIZED.
+ 1638  Because your environment variables are being reset or ignored by PyTorch inside the Anaconda terminal session, the cublasCreate(handle) function is failing to initialize. This happens when the version of PyTorch installed inside your clmvs environment attempts to communicate with your modern Windows NVIDIA GPU drivers using an incompatible internal CUDA toolkit binary compilation.
+ 1639  Instead of fighting the environment variables, we can fix this by changing one single line of code inside your repository. We will force the math operation to run safely on your CPU (where it takes a fraction of a millisecond for this step anyway), and then immediately send the results back to your GPU.
+ 1640  The Code Hack Fix
+ 1641  Step 1: Open the crashing file
+ 1642  Go to your file explorer and open the directory: c:\Research\GeoFusion\CL_MVSNet\networks\
+ 1643  Open the file clmvsnet.py using Notepad (or any text editor).
+ 1644  Step 2: Modify Line 154
+ 1645  Press Ctrl + F and search for this exact snippet:
+ 1646  Python
+ 1647  src_proj_new[:, :3, :4] = torch.matmul(src_proj[:, 1, :3, :3], src_proj[:, 0, :3, :4])
+ 1648  Replace that single line with the following three lines. This forces the matrix multiplication onto your computer's CPU backend, completely bypassing the broken cuBLAS GPU initialization routine:
+ 1649  Python
+ 1650  # Force the matrix multiplication to compute safely on the CPU to bypass the cuBLAS bug
+ 1651  cpu_matmul = torch.matmul(src_proj[:, 1, :3, :3].cpu(), src_proj[:, 0, :3, :4].cpu())
+ 1652  src_proj_new[:, :3, :4] = cpu_matmul.cuda()
+ 1653  Save the file (Ctrl + S) and close Notepad.
+ 1654  Step 3: Run the Test Command Cleanly
+ 1655  Now, switch back to your Anaconda Prompt and run your evaluation script again. It will skip right past the bugged cuBLASCreate function call:
+ 1656  Bash
+ 1657  python main.py --test --dataset_name "general_eval" --datapath "C:\Research\GeoFusion\CL_MVSNet\data\dtu" --img_size 576 768 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1658  Which file do you say
+ 1659  Looking at your project directory in image_4748e9.png, the file you need to open is model.py, not clmvsnet.py.
+ 1660  Your traceback error shows that main.py calls model.py, which is handling the testing loop where it crashes on line 154.
+ 1661  Where to find it
+ 1662  It is sitting directly in your root folder:
+ 1663  C:\Research\GeoFusion\CL_MVSNet\model.py
+ 1664  Step-by-step Code Modification
+ 1665  Right-click model.py in that folder and open it with Notepad.
+ 1666  Press Ctrl + F and search for this exact code snippet:
+ 1667  Python
+ 1668  src_proj_new[:, :3, :4] = torch.matmul(src_proj[:, 1, :3, :3], src_proj[:, 0, :3, :4])
+ 1669  Delete that single line and replace it with these three lines to force the calculation onto the CPU:
+ 1670  Python
+ 1671  # Force the matrix multiplication to compute safely on the CPU to bypass the cuBLAS bug
+ 1672  cpu_matmul = torch.matmul(src_proj[:, 1, :3, :3].cpu(), src_proj[:, 0, :3, :4].cpu())
+ 1673  src_proj_new[:, :3, :4] = cpu_matmul.cuda()
+ 1674  Save the file (Ctrl + S) and close Notepad.
+ 1675  Once saved, return to your Anaconda Prompt and re-run your test command. It will execute seamlessly past that point!
+ 1676  check and confimr import cv2
+ 1677  import time
+ 1678  import progressbar
+ 1679  import torch.backends.cudnn as cudnn
+ 1680  from tensorboardX import SummaryWriter
+ 1681  from torch.nn.parallel import DistributedDataParallel
+ 1682  from networks.clmvsnet import CLMVSNet
+ 1683  from datasets import get_loader
+ 1684  from tools import *
+ 1685  from loss import MVSLoss
+ 1686  from datasets.data_io import save_pfm
+ 1687  from filter import pcd_filter
+ 1688  from torchvision import transforms
+ 1689  class Model:
+ 1690  Checking through your text file, line 154 does not exist in this script. The matrix multiplication code block throwing the error is actually sitting inside the network backbone file: networks/clmvsnet.py.
+ 1691  Your model.py script is correct, but looking closely at your test() function (around line 237), we can find exactly why your system RAM ran completely out of memory right after a successful pass:
+ 1692  Python
+ 1693  outputs = self.network(data_cuda,"test")
+ 1694  end_time = time.time()
+ 1695  outputs = tensor2numpy_str(outputs) # <--- Memory leak source!
+ 1696  del data_cuda
+ 1697  The function tensor2numpy_str() creates a duplicate copy of the entire deep network's multi-stage dictionary structure in your system's raw memory without explicitly releasing the original GPU tensor references from the graph structure.
+ 1698  The Permanent Fix
+ 1699  We will modify networks/clmvsnet.py to fix the cuBLAS error, and clean up your test execution loop so it can handle the memory footprint on Windows.
+ 1700  Step 1: Fix the cuBLAS Crash
+ 1701  Navigate to: C:\Research\GeoFusion\CL_MVSNet\networks\
+ 1702  Open clmvsnet.py in Notepad.
+ 1703  Find this exact line (it will be around line 154):
+ 1704  Python
+ 1705  src_proj_new[:, :3, :4] = torch.matmul(src_proj[:, 1, :3, :3], src_proj[:, 0, :3, :4])
+ 1706  Replace it with these lines to compute matrix multiplication on the CPU:
+ 1707  Python
+ 1708  # Force matrix math onto CPU to bypass Windows driver initialization failure
+ 1709  cpu_matmul = torch.matmul(src_proj[:, 1, :3, :3].cpu(), src_proj[:, 0, :3, :4].cpu())
+ 1710  src_proj_new[:, :3, :4] = cpu_matmul.cuda()
+ 1711  Save (Ctrl + S) and close the file.
+ 1712  Step 2: Clear the Memory Leak in model.py
+ 1713  Open your root model.py file in Notepad.
+ 1714  Scroll down to the def test(self): block (around line 235-240).
+ 1715  Find this exact line:
+ 1716  Python
+ 1717  outputs = tensor2numpy_str(outputs)
+ 1718  del data_cuda
+ 1719  Change it to include an explicit memory cleanup hook directly under it:
+ 1720  Python
+ 1721  outputs = tensor2numpy_str(outputs)
+ 1722  del data_cuda
+ 1723  torch.cuda.empty_cache() # Clear unused GPU cache memory chunks
+ 1724  Save (Ctrl + S) and close the file.
+ 1725  Step 3: Execute clean
+ 1726  Open your Anaconda Prompt and run your target command:
+ 1727  Bash
+ 1728  python main.py --test --dataset_name "general_eval" --datapath "C:\Research\GeoFusion\CL_MVSNet\data\dtu" --img_size 576 768 --resume ".\pretrained_model\model.ckpt" --testlist ".\lists\dtu\test.txt"
+ 1729  cd Research_Gobika/cl_mvsnet_eval/
+ 1730  Open your Anaconda Prompt and run your target command:
+ 1731  conda activate clmvs_eval
+ 1732  export TORCH_CUDNN_BENCHMARK=1
+ 1733  Conversation with Gemini
+ 1734  I dont have test.py, then how it can be changed
+ 1735  Since the search results confirm that test.py is not physically sitting in your directory, it means the CL-MVSNet codebase relies on a script named main.py or train.py to handle testing flags.
+ 1736  Because we cannot execute the Linux shell file (dtu_test.sh) directly on Windows, we need to inspect the contents of that file to see what Python command it executes behind the scenes.
+ 1737  Follow these instructions to find and convert your execution path:
+ 1738  Step 1: Open dtu_test.sh in Notepad
+ 1739  Navigate to the scripts/ folder using Windows File Explorer (C:\Research\GeoFusion\CL_MVSNet\scripts\).
+ 1740  Right-click on dtu_test.sh, select Open With, and choose Notepad.
+ 1741  Step 2: Extract and Replace the Target Script
+ 1742  Inside that Notepad window, you will see a text string starting with python. It will look similar to one of these two configurations:
+ 1743  If it says python main.py ...
+ 1744  If it says python train.py ...
+ 1745  The command string will continue with arguments like --mode test or --mode eval.
+ 1746  Step 3: Execute the Extracted Path Natively on Windows
+ 1747  Once you see the exact file name (main.py or train.py) being used inside that shell file, copy the rest of the arguments and format them for your Windows Anaconda Prompt.
+ 1748  Swap out the script target and run the appropriate line below:
+ 1749  If the shell file references main.py:
+ 1750  Bash
+ 1751  python main.py --mode test --dataset_name dtu_video --datapath "C:\MVS_Data\dtu_testing" --testlist ".\lists\dtu\test.txt" --loadckpt ".\pretrained_model\model.ckpt" --outdir ".\outputs"
+ 1752  If the shell file references train.py:
+ 1753  Bash
+ 1754  python train.py --mode test --dataset_name dtu_video --datapath "C:\MVS_Data\dtu_testing" --testlist ".\lists\dtu\test.txt" --loadckpt ".\pretrained_model\model.ckpt" --outdir ".\outputs"
+ 1755  What is the exact name of the Python file written inside your dtu_test.sh text line?
+ 1756  #!/usr/bin/env bash
+ 1757  source /mnt/data/xkq/anaconda3/etc/profile.d/conda.sh
+ 1758  conda activate mvs
+ 1759  CUDA_VISIBLE_DEVICES=0 python main.py \
+ 1760  cd Research_Gobika/
+ 1761  git clone https://github.com/KaiqiangXiong/CL-MVSNet.git cl_mvsnet_eval
+ 1762  cd cl_mvsnet_eval/
+ 1763  ls
+ 1764  # 1. Create the isolated environment
+ 1765  conda create -n clmvs_eval python=3.8 -y
+ 1766  # 2. Activate it (your prompt prefix will change to (clmvs_eval))
+ 1767  conda activate clmvs_eval
+ 1768  # Install PyTorch and CUDA toolkit isolated strictly inside this environment
+ 1769  conda install pytorch torchvision torchaudio pytorch-cuda=11.8 -c pytorch -c nvidia -y
+ 1770  cd Research_Gobika/cl_mvsnet_eval/
+ 1771  conda activate clmvs_eval
+ 1772  export TORCH_CUDNN_BENCHMARK=1
+ 1773  python main.py   --test   --dataset_name "general_eval"   --datapath "/home/gobika/Research_Gobika/cl_mvsnet_eval/data/dtu"   --img_size 480 640   --nviews 5   --numdepth 128   --num_worker 4   --resume "./pretrained_model/model.ckpt"   --testlist "./lists/dtu/test.txt"
+ 1774  cd Research_Gobika/cl_mvsnet_eval/
+ 1775  conda activate clmvs_eval
+ 1776  export TORCH_CUDNN_BENCHMARK=1
+ 1777  python main.py   --test   --dataset_name "general_eval"   --datapath "/home/gobika/Research_Gobika/cl_mvsnet_eval/data/dtu"   --img_size 480 640   --nviews 5   --numdepth 128   --num_worker 4   --resume "./pretrained_model/model.ckpt"   --testlist "./lists/dtu/test.txt"
+ 1778  ls -F
+ 1779  find . -name "*eval*.py"
+ 1780  cd Research_Gobika/cl_mvsnet_eval/
+ 1781  find . -name "*.py" | grep -E "eval|metric"
+ 1782  cd ../
+ 1783  git clone https://github.com/jgandhi99/dtu_eval_python.git
+ 1784  git clone https://github.com/YoYoGo/MVSNet.git mvsnet_eval_tool
+ 1785  nano /home/gobika/Research_Gobika/dtu_eval.py
+ 1786  pip install open3d scipy
+ 1787  python /home/gobika/Research_Gobika/dtu_eval.py   --pred_dir "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs"   --gt_dir "/home/gobika/Research_Gobika/dtu_groundtruth"
+ 1788  python /home/gobika/Research_Gobika/dtu_eval.py   --pred_dir "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs"   --gt_dir "/home/gobika/Research_Gobika/dtu_groundtruth"
+ 1789  python /home/gobika/Research_Gobika/dtu_eval.py   --pred_dir "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs"   --gt_dir "/home/gobika/Research_Gobika/dtu_groundtruth"
+ 1790  find . -name "dtu_eval.py" -o -name "eval_dtu.py" -o -name "eval.py"
+ 1791  cd cl_mvsnet_eval/
+ 1792  find . -name "dtu_eval.py" -o -name "eval_dtu.py" -o -name "eval.py"
+ 1793  ls -l /home/gobika/Research_Gobika/cl_mvsnet_eval/
+ 1794  cd /home/gobika/Research_Gobika/GeoFusion
+ 1795  python eval_dtu.py 
+ 1796  conda activate clmvs_eval
+ 1797  python dtu_eval.py   --pred_dir "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs"   --gt_dir "/home/gobika/Research_Gobika/dtu_groundtruth"
+ 1798  python eval_dtu.py   --pred_dir "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs"   --gt_dir "/home/gobika/Research_Gobika/dtu_groundtruth"
+ 1799  pip install open3d
+ 1800  python eval_dtu.py   --pred_dir "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs"   --gt_dir "/home/gobika/Research_Gobika/dtu_groundtruth"
+ 1801  python eval_dtu.py   --pred "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs"   --gt "/home/gobika/Research_Gobika/dtu_groundtruth"
+ 1802  python eval_dtu.py   --pred "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs/mvsnet001_l3.ply"   --gt "/home/gobika/Research_Gobika/dtu_groundtruth/Points/stl/stl001_total.ply"
+ 1803  python eval_dtu.py --help
+ 1804  cd../
+ 1805  cd ../
+ 1806  python official_dtu_eval.py   --pred_dir "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs"   --gt_dir "/home/gobika/Research_Gobika/dtu_groundtruth"
+ 1807  cd /home/gobika/Research_Gobika/GeoFusion
+ 1808  python eval.py --help
+ 1809  python eval_dtu.py
+ 1810  ls /home/gobika/Research_Gobika/dtu_groundtruth/Points/stl/stl001_*
+ 1811  python eval_dtu_new.py --help
+ 1812  python eval_dtu.py --help
+ 1813  python eval.py --help
+ 1814  python official_dtu_eval.py   --pred_dir "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs"   --gt_dir "/home/gobika/Research_Gobika/dtu_groundtruth"
+ 1815  cd ../
+ 1816  python official_dtu_eval.py   --pred_dir "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs"   --gt_dir "/home/gobika/Research_Gobika/dtu_groundtruth"
+ 1817  python official_dtu_eval.py   --pred "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs"   --gt "/home/gobika/Research_Gobika/dtu_groundtruth"
+ 1818  python eval.py   --data "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs/mvsnet001_l3.ply"   --scan 1   --mode pcd \
+ 1819  python official_data_eval.py   --data "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs/mvsnet001_l3.ply"   --scan 1   --mode pcd 
+ 1820  python official_dtu_eval.py   --data "/home/gobika/Research_Gobika/cl_mvsnet_eval/outputs/mvsnet001_l3.ply"   --scan 1   --mode pcd 
+ 1821  chmod +x eval.sh
+ 1822  eval.sh
+ 1823  ./eval.sh 
+ 1824  cd Research_Gobika/GeoFusion
+ 1825  conda activate clmvs_eval
+ 1826  history
+ 1827  history > history.txt

@@ -1,0 +1,3 @@
+[SYSTEM] Production Pipeline Execution Context: cuda
+
+Processing Group Scan Instance: scan1
