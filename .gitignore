@@ -1,4 +1,5 @@
 
+
 # Models
 *.pth
 *.pt
@@ -14,3 +15,48 @@ __pycache__/
 
 # Logs
 logs/
+
+# Generated evaluation outputs
+outputs/**/*.npy
+
+# Generated point clouds
+outputs/**/*.ply
+
+# Generated logs
+outputs/**/*.log
+
+# Generated renders/visualizations
+outputs/**/*.png
+
+# Large generated logs
+*.log
+*.txt
+
+# Generated research outputs
+outputs/
+
+# Logs
+*.log
+train_log.txt
+log*.txt
+test.log
+
+# NumPy generated data
+*.npy
+
+# Large point clouds
+*.ply
+
+# Model/checkpoint files
+*.pth
+*.pt
+*.ckpt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Experiment/cache directories
+wandb/
+runs/
+
